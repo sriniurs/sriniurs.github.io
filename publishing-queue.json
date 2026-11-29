@@ -3,7 +3,7 @@
   "time_zone": "Asia/Kolkata",
   "publish_time": "05:00",
   "start_date": "2026-11-08",
-  "last_published_on": "2026-11-29",
+  "last_published_on": "2026-11-30",
   "entries": [
     {
       "number": 1,
@@ -361,8 +361,9 @@
       "path": "/million-satellites/",
       "title": "Why Does the US Want a Million Satellites for AI?",
       "not_before": "2026-11-30T05:00:00+05:30",
-      "status": "pending",
-      "card_html": "<li class=\"story-card\" data-queue-number=\"36\"><a href=\"/million-satellites/\"><div class=\"card-art art-5\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g stroke=\"#151515\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"61\" r=\"22\" fill=\"#8bd3e6\"/><ellipse cx=\"50\" cy=\"60\" rx=\"42\" ry=\"12\" transform=\"rotate(-24 50 60)\" fill=\"none\"/><rect x=\"44\" y=\"22\" width=\"12\" height=\"15\" rx=\"2\" fill=\"#ffbe70\"/><path d=\"M44 26H25v8h19m12-8h19v8H56\" fill=\"#dae5ff\"/></g></svg></div><div class=\"card-copy\"><h3>Why Does the US Want a Million Satellites for AI?</h3><p>How computing in orbit could work, and what it might mean for the night sky.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">30 Nov 2026</span></li>"
+      "status": "published",
+      "card_html": "<li class=\"story-card\" data-queue-number=\"36\"><a href=\"/million-satellites/\"><div class=\"card-art art-5\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g stroke=\"#151515\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"61\" r=\"22\" fill=\"#8bd3e6\"/><ellipse cx=\"50\" cy=\"60\" rx=\"42\" ry=\"12\" transform=\"rotate(-24 50 60)\" fill=\"none\"/><rect x=\"44\" y=\"22\" width=\"12\" height=\"15\" rx=\"2\" fill=\"#ffbe70\"/><path d=\"M44 26H25v8h19m12-8h19v8H56\" fill=\"#dae5ff\"/></g></svg></div><div class=\"card-copy\"><h3>Why Does the US Want a Million Satellites for AI?</h3><p>How computing in orbit could work, and what it might mean for the night sky.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">30 Nov 2026</span></li>",
+      "published_at": "2026-11-30T05:24:55+05:30"
     },
     {
       "number": 37,
