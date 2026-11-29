@@ -121,7 +121,7 @@ ul{list-style:none;margin:0;padding:0}
 .section-intro::after{content:"";flex:1;border-top:1px solid #bda27a}
 .section-intro h2{font:bold clamp(25px,2.45vw,38px)/1.1 var(--serif);letter-spacing:-.035em;margin:0}
 .story-grid{gap:clamp(12px,1.4vw,23px)}
-.story-grid .story-card{border-radius:15px;box-shadow:0 1px 4px #493a2020;overflow:hidden}
+.story-grid .story-card{background:#f5ead8;border-radius:15px;box-shadow:0 1px 4px #493a2020;overflow:hidden}
 .story-grid .story-card>a:focus-visible{outline-offset:-4px}
 .story-grid .card-art{aspect-ratio:2.75}
 .story-grid .reference-art .card-art img{object-fit:cover}
