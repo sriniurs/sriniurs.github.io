@@ -4,62 +4,8 @@
 <meta name="description" content="Explore everyday ideas with Zappy and Prof. Bolt. Illustrated stories from Srini Presents, with recent articles and an archive by month.">
 <link rel="canonical" href="https://srinipresents.com/archive/">
 <meta property="og:title" content="srini.presents — Stories for curious minds"><meta property="og:description" content="Big questions. Everyday stories. Explore with Zappy and Prof. Bolt."><meta property="og:image" content="https://srinipresents.com/assets/srini-presents-comic-banner.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<style>
-:root{--cream:#fff9e7;--paper:#fffdf4;--navy:#09283f;--red:#bc2236;--turquoise:#08b6bc;--yellow:#ffe53a;--muted:#5b656b;--line:#dcd6c3;color-scheme:light}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.55 "Trebuchet MS",Arial,sans-serif}
-a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid var(--turquoise);outline-offset:5px}
-.skip-link{position:fixed;left:16px;top:-100px;z-index:99;background:white;padding:12px}.skip-link:focus{top:10px}
-.site-nav{border-bottom:1px solid var(--line);background:var(--cream)}
-.nav-inner{max-width:1200px;margin:auto;padding:18px 30px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.wordmark{font:bold italic 26px/1 Georgia,serif;letter-spacing:-1px;text-decoration:none;color:var(--red)}
-.nav-links{display:flex;gap:26px}.nav-links a{text-decoration:none;font-size:13px;font-weight:bold}.nav-links a:hover{text-decoration:underline}
-.page{max-width:1200px;margin:auto;padding:28px 30px 60px}
-.hero{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--navy);border-radius:18px;background:#fff4cd;overflow:hidden;box-shadow:5px 5px 0 var(--navy)}
-.hero-copy{padding:38px 34px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.eyebrow{margin:0 0 16px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:900}
-h1{margin:0 0 18px;font:bold italic clamp(38px,4.5vw,60px)/1.03 Georgia,serif;letter-spacing:-2px;color:var(--red)}
-.hero-sub{font-size:17px;line-height:1.6;max-width:36ch;margin:0 0 22px}
-.hero-sub strong{color:var(--red)}.hero-art{width:100%;height:100%;min-height:350px;object-fit:cover;object-position:center}
-.hero-button{display:inline-flex;gap:24px;align-items:center;border:2px solid var(--navy);padding:10px 20px;background:var(--yellow);box-shadow:3px 3px 0 var(--navy);text-decoration:none;border-radius:6px;font-weight:bold;font-size:14px}
-.hero-button:hover{background:#ffef7b}
-.meet{display:flex;gap:18px;margin-top:20px;padding-top:15px;border-top:1px solid #d9cda4;font-size:12px;flex-wrap:wrap}
-.meet p{margin:0}.meet b{display:block;font-size:14px}
-.section-intro{margin:36px 0 20px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:12px}
-.section-intro p{margin:0;font-size:12px;color:var(--muted)}.section-intro b{font-size:11px;letter-spacing:1.7px;text-transform:uppercase}
-.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:start}
-.article-layout>*{min-width:0}.tg-h{margin:0 0 18px;font:bold 27px/1.2 Georgia,serif;letter-spacing:-.5px}
-ul{list-style:none;padding:0;margin:0}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.story-card{position:relative;background:var(--paper);border:1px solid #d3cdb9;border-radius:12px;overflow:hidden;transition:transform .18s,box-shadow .18s}
-.story-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px #09283f12;border-color:var(--navy)}
-.story-card>a{display:block;text-decoration:none;height:100%}.card-art{height:150px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #09283f18;background-image:radial-gradient(#09283f18 .8px,transparent .8px);background-size:6px 6px}
-.art-0{background-color:#f4d68d}.art-1{background-color:#cde7df}.art-2{background-color:#d6e6ef}.art-3{background-color:#f2d8d6}
-.card-art svg{width:110px;height:110px;filter:drop-shadow(3px 4px 0 #fff9)}
-.card-copy{padding:39px 20px 18px}.card-copy h3{font:bold 21px/1.25 Georgia,serif;letter-spacing:-.3px;margin:0 0 10px}
-.card-copy p{font-size:13px;color:var(--muted);margin:0 0 18px;line-height:1.6}
-.read-link{font-weight:bold;font-size:12px;color:var(--red);display:flex;justify-content:space-between}
-.read-link b{font-size:18px;line-height:1}.story-date{position:absolute;top:164px;left:20px;font-size:11px;letter-spacing:.5px;color:var(--muted);pointer-events:none}
-.story-grid>.story-card:first-child{grid-column:1/-1}.story-grid>.story-card:first-child>a{display:grid;grid-template-columns:42% 58%}
-.story-grid>.story-card:first-child .card-art{height:100%;min-height:230px;border-bottom:0;border-right:1px solid #09283f18}
-.story-grid>.story-card:first-child .card-art svg{width:160px;height:160px}
-.story-grid>.story-card:first-child .card-copy{padding:48px 24px 24px}
-.story-grid>.story-card:first-child .card-copy h3{font-size:29px}.story-grid>.story-card:first-child .story-date{left:calc(42% + 24px);top:20px}
-aside{padding-top:2px}.older-articles{background:#fff4d4;border:1px solid #d9cda4;border-top:4px solid var(--navy);border-radius:6px;padding:18px}
-summary{cursor:pointer;font-weight:bold;line-height:1.5}.older-articles>summary{font: bold 20px/1.4 Georgia,serif}
-.archive-hint{font-size:12px;color:var(--muted);margin:12px 0 16px}.archive-topic{border-top:1px solid #d9cda4;padding:12px 0}
-.archive-topic>summary{font-size:13px}.archive-topic .story-card{border:0;border-radius:0;background:transparent;margin:12px 0;padding:0 0 12px;border-bottom:1px solid #d9cda4;overflow:visible;transform:none;box-shadow:none}
-.archive-topic .card-art,.archive-topic .card-copy p,.archive-topic .read-link{display:none}
-.archive-topic .card-copy{padding:0}.archive-topic .card-copy h3{font: bold 14px/1.5 "Trebuchet MS",Arial,sans-serif;margin:0 0 4px}
-.archive-topic .story-date{position:static;font-size:11px}.archive-topic a:hover h3{color:var(--red)}
-.archive-note{margin:18px 2px;font-size:12px;color:var(--muted);line-height:1.7}
-.site-footer{border-top:1px solid var(--line);margin-top:42px;padding:24px 0;display:flex;justify-content:space-between;gap:18px;color:var(--muted);font-size:12px}
-.site-footer b{font:bold italic 20px Georgia,serif;color:var(--red)}
-body>.page>ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-@media(max-width:950px){.article-layout{grid-template-columns:minmax(0,1fr) 225px;gap:20px}.hero-copy{padding:28px 26px}.hero-art{min-height:330px}.card-copy{padding-left:16px;padding-right:16px}.card-copy h3{font-size:19px}}
-@media(max-width:760px){.page{padding:20px 18px 36px}.nav-inner{padding:18px}.nav-links{gap:18px}.hero{grid-template-columns:1fr}.hero-copy{padding:28px}h1{font-size:48px}.hero-art{height:auto;min-height:0;aspect-ratio:3/2}.hero-sub{max-width:45ch}.article-layout{grid-template-columns:1fr;gap:30px}.section-intro{margin-top:30px}.section-intro p{max-width:24ch;text-align:right}.site-footer{flex-direction:column}body>.page>ul{grid-template-columns:1fr 1fr}}
-@media(max-width:450px){.wordmark{font-size:23px}.nav-links a{font-size:12px}.nav-links{gap:12px}.hero-copy{padding:24px}h1{font-size:43px}.story-grid{grid-template-columns:1fr}.story-grid>.story-card:first-child>a{display:block}.story-grid>.story-card:first-child .card-art{height:170px;min-height:0;border-right:0;border-bottom:1px solid #09283f18}.story-grid>.story-card:first-child .card-art svg{width:125px;height:125px}.story-grid>.story-card:first-child .card-copy{padding:39px 20px 20px}.story-grid>.story-card:first-child .card-copy h3{font-size:24px}.story-grid>.story-card:first-child .story-date{left:20px;top:184px}.card-art{height:155px}.story-date{top:169px}.card-copy h3{font-size:23px}.section-intro{align-items:start}.section-intro p{font-size:11px}body>.page>ul{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.story-card{transition:none}.story-card:hover{transform:none}}
-</style><style id="brand-logo">.brand{display:inline-flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0 0 14px}.brand img{display:block;width:210px;max-width:70vw;height:auto;background:#ebeae0;border:3px solid #151515;border-radius:14px;padding:6px 10px;box-shadow:4px 4px 0 #151515}.brand .tagline{margin:0!important}.wordmark img.brand-mark{display:block;height:92px;width:auto;margin:-6px 0}@media(max-width:640px){.brand img{width:180px}.wordmark img.brand-mark{height:66px;margin:-4px 0}}</style><style id="archive-collections">.archive-collections{margin:0 0 32px;padding:24px;background:#fff4cd;border:2px solid var(--navy);border-radius:16px;box-shadow:4px 4px var(--navy)}.archive-collections h1{font-size:clamp(36px,7vw,55px)}.archive-collections ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.archive-collections .hero-button{width:100%;height:100%;justify-content:space-between;gap:8px}@media(max-width:650px){.archive-collections ul{grid-template-columns:1fr}}</style></head><body>
+<link rel="stylesheet" href="/assets/magazine/site.css">
+</head><body>
 <!-- sitenav:auto --><link rel="stylesheet" href="/assets/reader-navigation.css">
 <div class="sr-reader-slot"><nav class="sr-reader-bar" aria-label="Reader navigation">
 <a class="sr-reader-back" href="/"><span aria-hidden="true">&larr;</span> Back</a>
@@ -68,11 +14,25 @@ body>.page>ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 </nav></div>
 <script defer src="/assets/reader-navigation.js"></script>
 <!-- /sitenav:auto -->
-<a class="skip-link" href="#recent">Skip to articles</a>
-<nav class="site-nav" aria-label="Main navigation"><div class="nav-inner"><a class="wordmark" href="/"><img data-brand-logo class="brand-mark" src="/assets/brand/logo-clear.png" alt="srini.presents" width="560" height="257"></a><div class="nav-links"><a href="#recent">Read the stories</a><a href="#older-articles" id="archive-link">Archive</a><a href="/about/">About</a></div></div></nav>
-<div class="page">
+<a class="skip-link" href="#archive-main">Skip to articles</a>
+<header class="masthead">
+  <div class="mast-inner">
+    <img class="palace" src="/assets/magazine/palace.webp" alt="" width="266" height="99">
+    <a class="mast-wordmark" href="/">srini presents</a>
+    <p class="tagline">The Whole Story, Simply Told.</p>
+    <nav class="mast-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <details class="explore-menu"><summary>Explore <span aria-hidden="true">⌄</span></summary>
+        <div class="explore-links"><span class="explore-label">Explore by topic</span><div class="explore-topics"><a href="/?topic=local#recent">Mysuru &amp; Karnataka</a><a href="/?topic=india#recent">India</a><a href="/?topic=money#recent">Money</a><a href="/?topic=health#recent">Health</a><a href="/?topic=science#recent">Science &amp; AI</a><a href="/?topic=culture#recent">Culture</a><a href="/?topic=curiosity#recent">Curiosity</a><a href="/?topic=all#recent">All stories</a></div><a class="explore-archive" href="/archive/#older-articles">Browse by month <span aria-hidden="true">→</span></a></div>
+      </details>
+      <a href="/archive/" aria-current="page">Archive</a><a href="/about/">About</a>
+      <a class="search-link" href="/search/" aria-label="Search"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7.5"/><path d="m17 17 7 7"/></svg></a>
+    </nav>
+  </div>
+</header>
+<main class="page archive-page" id="archive-main" tabindex="-1">
 <section class="archive-collections" aria-labelledby="archive-title"><h1 id="archive-title">Archive</h1><ul><li><a class="hero-button" href="/">Srini Presents <b aria-hidden="true">→</b></a></li><li><a class="hero-button" href="/health/">Health <b aria-hidden="true">→</b></a></li></ul></section>
-<div class="section-intro"><b>The reading room</b><p>Pick a story. Follow your curiosity.</p></div>
+<p class="archive-intro">Pick a story. Follow your curiosity. <a href="#older-articles" id="archive-link">Browse by month <span aria-hidden="true">↓</span></a></p>
 <ul>
 <li class="story-card" data-queue-number="35"><a href="/gold-fell/"><div class="card-art art-4"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><rect x="12" y="62" width="32" height="15" rx="3" fill="#ffd56f"/><rect x="51" y="62" width="32" height="15" rx="3" fill="#ffd56f"/><rect x="32" y="47" width="32" height="15" rx="3" fill="#ffe69c"/><path d="M15 20l21 11 15-7 29 16m-13 0h13V28" fill="none"/></g></svg></div><div class="card-copy"><h3>Gold Fell 26%. What Happened to the Safest Investment?</h3><p>Why gold rose, what drove the fall, and why prices in India moved differently.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">29 Nov 2026</span></li>
 
@@ -155,14 +115,20 @@ body>.page>ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 <li class="story-card"><a href="/smaller-houses/"><div class="card-art art-1"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><path d="M14 48L50 18L86 48" fill="#e63946"/><path d="M22 46V86H78V46" fill="#ffd23f"/><rect x="40" y="62" width="20" height="24" fill="#1f7ad1"/></g></svg></div><div class="card-copy"><h3>Why Do Indian Houses Keep Getting Smaller?</h3><p>Carpet area, price per square foot and the sofa test: why your budget buys less space.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">30 Oct 2026</span></li>
 <li class="story-card"><a href="/banana-peel/"><div class="card-art art-0"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><path d="M20 70Q40 90 74 64Q52 70 34 40Z" fill="#ffd23f"/><path d="M34 40L28 30" stroke-width="5"/><path d="M14 86H86" /></g></svg></div><div class="card-copy"><h3>What Happens to Your Banana Peel After the Garbage Truck Leaves?</h3><p>One Mysuru banana peel, followed from the kitchen caddy to a handful of compost.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">29 Oct 2026</span></li>
 </ul>
+<script src="/assets/magazine/site.js"></script>
 <script id="theme-groups-js">
 (function(){
  var source=document.querySelector('.page>ul');if(!source)return;
  var articles=Array.prototype.slice.call(source.children);
- var layout=document.createElement('main');layout.className='article-layout';
+ var layout=document.createElement('div');layout.className='article-layout';
  var recent=document.createElement('section');recent.id='recent';recent.setAttribute('aria-labelledby','recent-heading');
- var heading=document.createElement('h2');heading.id='recent-heading';heading.className='tg-h';heading.textContent='Recent 7 articles';recent.appendChild(heading);
- var list=document.createElement('ul');list.className='story-grid';articles.slice(0,7).forEach(function(li){list.appendChild(li);});recent.appendChild(list);layout.appendChild(recent);
+ var heading=document.createElement('h2');heading.id='recent-heading';heading.className='tg-h';heading.textContent='Recent stories';recent.appendChild(heading);
+ var list=document.createElement('ul');list.className='story-grid';articles.slice(0,7).forEach(function(li){
+   const date = li.querySelector('.story-date');
+   if (date) li.querySelector('.card-copy').prepend(date);
+   list.appendChild(li);
+   window.magazineCover?.(li);
+ });recent.appendChild(list);layout.appendChild(recent);
  var older=articles.slice(7);
  if(older.length){
   var sidebar=document.createElement('aside');sidebar.setAttribute('aria-label','Older articles');
@@ -172,7 +138,7 @@ body>.page>ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   var groups={};
   var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
   older.forEach(function(li){
-   var text=(li.querySelector('span')||{}).textContent||'';
+   var text=(li.querySelector('.story-date')||{}).textContent||'';
    var match=text.match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);
    var month=match?months.findIndex(function(name){return name.slice(0,3).toLowerCase()===match[2].slice(0,3).toLowerCase();}):-1;
    var key=month>=0?match[3]+'-'+String(month+1).padStart(2,'0'):'0000-00';
@@ -187,13 +153,14 @@ body>.page>ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
    var title=document.createElement('summary');title.textContent=group.label+' ('+group.items.length+')';section.appendChild(title);
    var items=document.createElement('ul');group.items.sort(function(a,b){return b.day-a.day;}).forEach(function(item){items.appendChild(item.li);});section.appendChild(items);archive.appendChild(section);
   });
+  if(location.hash==='#older-articles') archive.open=true;
   sidebar.appendChild(archive);var note=document.createElement('p');note.className='archive-note';note.textContent='Good stories are always worth revisiting. Open a month to explore earlier reads.';sidebar.appendChild(note);layout.appendChild(sidebar);
  }
  source.parentNode.insertBefore(layout,source);source.remove();
 })();
 </script>
-<footer class="site-footer"><b>srini.presents</b><div>Stay curious. There’s always another story. · <a href="/about/">About</a></div></footer>
-</div>
+</main>
+<footer class="site-footer"><a class="footer-brand" href="/">srini.presents</a><span>Made in Mysuru · Stay curious.</span><a href="/about/">About</a></footer>
 <script>document.getElementById('archive-link').addEventListener('click',function(event){var archive=document.getElementById('older-articles');if(archive){archive.open=true;}else{event.preventDefault();document.getElementById('recent').scrollIntoView();}});</script>
 <script data-goatcounter="https://sriniurs.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
