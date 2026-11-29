@@ -30,6 +30,22 @@ and direct article URLs are public immediately: this queue schedules homepage
 discovery, not private access. Private-until-release material must not be committed
 to this public repository before its release time.
 
+## Homepage cover artwork
+
+When preparing a new article upload, create a fresh, story-specific landscape
+illustration alongside the article, like a Bhakti or Health cover. Use a painted
+editorial style, with no headline, labels, logos, or other overlaid text. Keep
+the subject clear at a wide crop and export as a 1200 × 440 WebP.
+
+Include the cover in the same upload under
+`assets/magazine/stories/<slug>.webp`, matching the article URL's slug exactly.
+The homepage uses it on the article card and in the hero when that article is
+featured. If the cover is missing or fails to load, the card's existing
+illustration is used. No queue field or scheduling change is needed.
+
+This is homepage artwork only: retain the article's existing illustrations and
+layout, and keep its social-preview and vertical-share assets separate.
+
 ## Publishing behaviour
 
 The script validates the queue, source lists and article files before editing.

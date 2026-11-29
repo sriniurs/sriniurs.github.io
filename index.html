@@ -179,6 +179,19 @@ ul{list-style:none;margin:0;padding:0}
   .mast-nav>a,.mast-nav summary{padding-inline:5px}
   .mast-nav [aria-current]{padding-inline:10px}
 }
+/* Illustration-first cards: existing story artwork on reusable magazine backdrops. */
+.card-art.magazine-scene{background-color:#e5d6af;background-image:var(--scene);background-position:center;background-size:cover}
+.card-art.magazine-scene>svg{height:81%;width:auto;max-width:72%;min-width:0;max-height:180px;filter:drop-shadow(0 2px 0 #ffedc5) drop-shadow(0 6px 4px #1526274a)}
+.spotlight .card-art.magazine-scene>svg{height:75%;max-height:275px}
+.card-art.magazine-scene>img{object-fit:cover}
+@media(max-width:660px){.card-art.magazine-scene>svg{max-height:145px}}
+.scene-local{--scene:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20590%20215%22%3E%0A%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%220%22%20y2%3D%221%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23e9dbab%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f4cd7d%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3Cpattern%20id%3D%22t%22%20width%3D%2212%22%20height%3D%2213%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M0%203h3m4%205h4m-7%204h2%22%20stroke%3D%22%23fff8e3%22%20stroke-width%3D%22.5%22%20opacity%3D%22.62%22%2F%3E%3Cpath%20d%3D%22M5%201h1m5%209h1%22%20stroke%3D%22%23362319%22%20stroke-width%3D%22.5%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%0A%20%3Cpath%20fill%3D%22url%28%23g%29%22%20d%3D%22M0%200h590v215H0z%22%2F%3E%0A%20%3Ccircle%20cx%3D%22296%22%20cy%3D%22103%22%20r%3D%2278%22%20fill%3D%22%23f4cd7d%22%20opacity%3D%22.85%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20116C66%20103%20101%2055%20163%2078c60%2021%2074%2035%20128%2025%2086-15%2093-52%20158-39%2050%2010%2080%2043%20141%2041v110H0z%22%20fill%3D%22%2389ad91%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20145c54-29%20103%2016%20183-1s98-42%20163-28%20123%2042%20244-4v103H0z%22%20fill%3D%22%23447c73%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20124c76-49%20127-62%20217-33-24%204-46%2013-69%2029C81%20174%2034%20151%200%20167M590%20108c-85%200-139%2021-211%2068h211%22%20fill%3D%22%23f4e0aa%22%20opacity%3D%22.65%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20185c80-30%20149%2020%20232%208%20125-18%20168-31%20226-31%2041%200%2097%2026%20132%2017v36H0z%22%20fill%3D%22%23234f54%22%20opacity%3D%22.84%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20207c144-17%20224%2010%20356-10s184%200%20234%200%22%20fill%3D%22none%22%20stroke%3D%22%23f4d79f%22%20opacity%3D%22.55%22%2F%3E%0A%20%3Cpath%20fill%3D%22url%28%23t%29%22%20d%3D%22M0%200h590v215H0z%22%20opacity%3D%22.85%22%2F%3E%3C%2Fsvg%3E")}
+.scene-india{--scene:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20590%20215%22%3E%0A%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%220%22%20y2%3D%221%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23e9ce9b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7bb63%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3Cpattern%20id%3D%22t%22%20width%3D%2212%22%20height%3D%2213%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M0%203h3m4%205h4m-7%204h2%22%20stroke%3D%22%23fff8e3%22%20stroke-width%3D%22.5%22%20opacity%3D%22.62%22%2F%3E%3Cpath%20d%3D%22M5%201h1m5%209h1%22%20stroke%3D%22%23362319%22%20stroke-width%3D%22.5%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%0A%20%3Cpath%20fill%3D%22url%28%23g%29%22%20d%3D%22M0%200h590v215H0z%22%2F%3E%0A%20%3Ccircle%20cx%3D%22296%22%20cy%3D%22103%22%20r%3D%2278%22%20fill%3D%22%23f7bb63%22%20opacity%3D%22.85%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20116C66%20103%20101%2055%20163%2078c60%2021%2074%2035%20128%2025%2086-15%2093-52%20158-39%2050%2010%2080%2043%20141%2041v110H0z%22%20fill%3D%22%23bca169%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20145c54-29%20103%2016%20183-1s98-42%20163-28%20123%2042%20244-4v103H0z%22%20fill%3D%22%239f6b50%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20152h590M0%20166h590%22%20stroke%3D%22%23ffde96%22%20opacity%3D%22.5%22%2F%3E%3Cpath%20d%3D%22M35%2094h65m-16-11h81m293%2016h87m-67-14h49%22%20stroke%3D%22%23f8e2b0%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20185c80-30%20149%2020%20232%208%20125-18%20168-31%20226-31%2041%200%2097%2026%20132%2017v36H0z%22%20fill%3D%22%23684a46%22%20opacity%3D%22.84%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20207c144-17%20224%2010%20356-10s184%200%20234%200%22%20fill%3D%22none%22%20stroke%3D%22%23f4d79f%22%20opacity%3D%22.55%22%2F%3E%0A%20%3Cpath%20fill%3D%22url%28%23t%29%22%20d%3D%22M0%200h590v215H0z%22%20opacity%3D%22.85%22%2F%3E%3C%2Fsvg%3E")}
+.scene-money{--scene:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20590%20215%22%3E%0A%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%220%22%20y2%3D%221%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23e0d0a2%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f8d580%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3Cpattern%20id%3D%22t%22%20width%3D%2212%22%20height%3D%2213%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M0%203h3m4%205h4m-7%204h2%22%20stroke%3D%22%23fff8e3%22%20stroke-width%3D%22.5%22%20opacity%3D%22.62%22%2F%3E%3Cpath%20d%3D%22M5%201h1m5%209h1%22%20stroke%3D%22%23362319%22%20stroke-width%3D%22.5%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%0A%20%3Cpath%20fill%3D%22url%28%23g%29%22%20d%3D%22M0%200h590v215H0z%22%2F%3E%0A%20%3Ccircle%20cx%3D%22296%22%20cy%3D%22103%22%20r%3D%2278%22%20fill%3D%22%23f8d580%22%20opacity%3D%22.85%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20116C66%20103%20101%2055%20163%2078c60%2021%2074%2035%20128%2025%2086-15%2093-52%20158-39%2050%2010%2080%2043%20141%2041v110H0z%22%20fill%3D%22%23a9b68d%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20145c54-29%20103%2016%20183-1s98-42%20163-28%20123%2042%20244-4v103H0z%22%20fill%3D%22%23639183%22%2F%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff0c0%22%20opacity%3D%22.65%22%3E%3Cpath%20d%3D%22M16%20151%2089%20129l57%208%2057-28%2057%2010%2072-42%2061%2015%2073-37%20101-20%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M29%20107h530m-530%2028h530m-530%2028h530M87%2068v110m81-110v110m81-110v110m81-110v110m81-110v110m81-110v110%22%2F%3E%3C%2Fg%3E%0A%20%3Cpath%20d%3D%22M0%20185c80-30%20149%2020%20232%208%20125-18%20168-31%20226-31%2041%200%2097%2026%20132%2017v36H0z%22%20fill%3D%22%2334595c%22%20opacity%3D%22.84%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20207c144-17%20224%2010%20356-10s184%200%20234%200%22%20fill%3D%22none%22%20stroke%3D%22%23f4d79f%22%20opacity%3D%22.55%22%2F%3E%0A%20%3Cpath%20fill%3D%22url%28%23t%29%22%20d%3D%22M0%200h590v215H0z%22%20opacity%3D%22.85%22%2F%3E%3C%2Fsvg%3E")}
+.scene-health{--scene:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20590%20215%22%3E%0A%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%220%22%20y2%3D%221%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23cde5d7%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f1e6b1%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3Cpattern%20id%3D%22t%22%20width%3D%2212%22%20height%3D%2213%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M0%203h3m4%205h4m-7%204h2%22%20stroke%3D%22%23fff8e3%22%20stroke-width%3D%22.5%22%20opacity%3D%22.62%22%2F%3E%3Cpath%20d%3D%22M5%201h1m5%209h1%22%20stroke%3D%22%23362319%22%20stroke-width%3D%22.5%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%0A%20%3Cpath%20fill%3D%22url%28%23g%29%22%20d%3D%22M0%200h590v215H0z%22%2F%3E%0A%20%3Ccircle%20cx%3D%22296%22%20cy%3D%22103%22%20r%3D%2278%22%20fill%3D%22%23f1e6b1%22%20opacity%3D%22.85%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20116C66%20103%20101%2055%20163%2078c60%2021%2074%2035%20128%2025%2086-15%2093-52%20158-39%2050%2010%2080%2043%20141%2041v110H0z%22%20fill%3D%22%2393c6ac%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20145c54-29%20103%2016%20183-1s98-42%20163-28%20123%2042%20244-4v103H0z%22%20fill%3D%22%235b9c8e%22%2F%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23f7f7de%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.76%22%3E%3Cpath%20d%3D%22M0%20123h66l13-19%2011%2040%2019-66%2017%2045h76m185%200h73l13-19%2011%2040%2019-66%2017%2045h70%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%2270%22%20r%3D%2239%22%2F%3E%3Ccircle%20cx%3D%22493%22%20cy%3D%2278%22%20r%3D%2248%22%2F%3E%3C%2Fg%3E%0A%20%3Cpath%20d%3D%22M0%20185c80-30%20149%2020%20232%208%20125-18%20168-31%20226-31%2041%200%2097%2026%20132%2017v36H0z%22%20fill%3D%22%23286677%22%20opacity%3D%22.84%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20207c144-17%20224%2010%20356-10s184%200%20234%200%22%20fill%3D%22none%22%20stroke%3D%22%23f4d79f%22%20opacity%3D%22.55%22%2F%3E%0A%20%3Cpath%20fill%3D%22url%28%23t%29%22%20d%3D%22M0%200h590v215H0z%22%20opacity%3D%22.85%22%2F%3E%3C%2Fsvg%3E")}
+.scene-science{--scene:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20590%20215%22%3E%0A%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%220%22%20y2%3D%221%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23a3c2c2%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23efdf9d%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3Cpattern%20id%3D%22t%22%20width%3D%2212%22%20height%3D%2213%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M0%203h3m4%205h4m-7%204h2%22%20stroke%3D%22%23fff8e3%22%20stroke-width%3D%22.5%22%20opacity%3D%22.62%22%2F%3E%3Cpath%20d%3D%22M5%201h1m5%209h1%22%20stroke%3D%22%23362319%22%20stroke-width%3D%22.5%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%0A%20%3Cpath%20fill%3D%22url%28%23g%29%22%20d%3D%22M0%200h590v215H0z%22%2F%3E%0A%20%3Ccircle%20cx%3D%22296%22%20cy%3D%22103%22%20r%3D%2278%22%20fill%3D%22%23efdf9d%22%20opacity%3D%22.85%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20116C66%20103%20101%2055%20163%2078c60%2021%2074%2035%20128%2025%2086-15%2093-52%20158-39%2050%2010%2080%2043%20141%2041v110H0z%22%20fill%3D%22%2382a4b2%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20145c54-29%20103%2016%20183-1s98-42%20163-28%20123%2042%20244-4v103H0z%22%20fill%3D%22%2355758d%22%2F%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23f5e9b8%22%20opacity%3D%22.8%22%3E%3Cellipse%20cx%3D%22106%22%20cy%3D%2287%22%20rx%3D%2271%22%20ry%3D%2221%22%20transform%3D%22rotate%28-20%20106%2087%29%22%2F%3E%3Cellipse%20cx%3D%22492%22%20cy%3D%2291%22%20rx%3D%2271%22%20ry%3D%2222%22%20transform%3D%22rotate%2823%20492%2091%29%22%2F%3E%3Cpath%20d%3D%22M52%2043h16m-8-8v16m474%2011h17m-8-8v16m-123-36h12m-6-6v12%22%2F%3E%3C%2Fg%3E%0A%20%3Cpath%20d%3D%22M0%20185c80-30%20149%2020%20232%208%20125-18%20168-31%20226-31%2041%200%2097%2026%20132%2017v36H0z%22%20fill%3D%22%23284963%22%20opacity%3D%22.84%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20207c144-17%20224%2010%20356-10s184%200%20234%200%22%20fill%3D%22none%22%20stroke%3D%22%23f4d79f%22%20opacity%3D%22.55%22%2F%3E%0A%20%3Cpath%20fill%3D%22url%28%23t%29%22%20d%3D%22M0%200h590v215H0z%22%20opacity%3D%22.85%22%2F%3E%3C%2Fsvg%3E")}
+.scene-culture{--scene:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20590%20215%22%3E%0A%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%220%22%20y2%3D%221%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23f0ce9d%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f4ce78%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3Cpattern%20id%3D%22t%22%20width%3D%2212%22%20height%3D%2213%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M0%203h3m4%205h4m-7%204h2%22%20stroke%3D%22%23fff8e3%22%20stroke-width%3D%22.5%22%20opacity%3D%22.62%22%2F%3E%3Cpath%20d%3D%22M5%201h1m5%209h1%22%20stroke%3D%22%23362319%22%20stroke-width%3D%22.5%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%0A%20%3Cpath%20fill%3D%22url%28%23g%29%22%20d%3D%22M0%200h590v215H0z%22%2F%3E%0A%20%3Ccircle%20cx%3D%22296%22%20cy%3D%22103%22%20r%3D%2278%22%20fill%3D%22%23f4ce78%22%20opacity%3D%22.85%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20116C66%20103%20101%2055%20163%2078c60%2021%2074%2035%20128%2025%2086-15%2093-52%20158-39%2050%2010%2080%2043%20141%2041v110H0z%22%20fill%3D%22%23ca926a%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20145c54-29%20103%2016%20183-1s98-42%20163-28%20123%2042%20244-4v103H0z%22%20fill%3D%22%23a65c51%22%2F%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffe4af%22%20opacity%3D%22.75%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M20%20158V84l38-34%2038%2034v74m16%200V74l38-34%2038%2034v84m214%200V74l38-34%2038%2034v84m16%200V84l38-34%2038%2034v74%22%2F%3E%3Cpath%20d%3D%22M33%20152V93l25-23%2025%2023v59m42%200V83l25-23%2025%2023v69m240%200V83l25-23%2025%2023v69m42%200V93l25-23%2025%2023v59%22%2F%3E%3C%2Fg%3E%0A%20%3Cpath%20d%3D%22M0%20185c80-30%20149%2020%20232%208%20125-18%20168-31%20226-31%2041%200%2097%2026%20132%2017v36H0z%22%20fill%3D%22%236b454d%22%20opacity%3D%22.84%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20207c144-17%20224%2010%20356-10s184%200%20234%200%22%20fill%3D%22none%22%20stroke%3D%22%23f4d79f%22%20opacity%3D%22.55%22%2F%3E%0A%20%3Cpath%20fill%3D%22url%28%23t%29%22%20d%3D%22M0%200h590v215H0z%22%20opacity%3D%22.85%22%2F%3E%3C%2Fsvg%3E")}
+.scene-curiosity{--scene:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20590%20215%22%3E%0A%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%220%22%20y2%3D%221%22%20gradientUnits%3D%22objectBoundingBox%22%3E%3Cstop%20stop-color%3D%22%23d9d4c7%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f0d894%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3Cpattern%20id%3D%22t%22%20width%3D%2212%22%20height%3D%2213%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Cpath%20d%3D%22M0%203h3m4%205h4m-7%204h2%22%20stroke%3D%22%23fff8e3%22%20stroke-width%3D%22.5%22%20opacity%3D%22.62%22%2F%3E%3Cpath%20d%3D%22M5%201h1m5%209h1%22%20stroke%3D%22%23362319%22%20stroke-width%3D%22.5%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%0A%20%3Cpath%20fill%3D%22url%28%23g%29%22%20d%3D%22M0%200h590v215H0z%22%2F%3E%0A%20%3Ccircle%20cx%3D%22296%22%20cy%3D%22103%22%20r%3D%2278%22%20fill%3D%22%23f0d894%22%20opacity%3D%22.85%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20116C66%20103%20101%2055%20163%2078c60%2021%2074%2035%20128%2025%2086-15%2093-52%20158-39%2050%2010%2080%2043%20141%2041v110H0z%22%20fill%3D%22%23a0b8a6%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20145c54-29%20103%2016%20183-1s98-42%20163-28%20123%2042%20244-4v103H0z%22%20fill%3D%22%2372978c%22%2F%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23f8ebc8%22%20stroke-width%3D%222%22%20opacity%3D%22.8%22%3E%3Cpath%20d%3D%22m76%2031%205%2015%2015%205-15%205-5%2015-5-15-15-5%2015-5zm421%2016%206%2017%2017%206-17%206-6%2017-6-17-17-6%2017-6z%22%2F%3E%3Ccircle%20cx%3D%2288%22%20cy%3D%2298%22%20r%3D%2222%22%2F%3E%3Ccircle%20cx%3D%22515%22%20cy%3D%22107%22%20r%3D%2233%22%2F%3E%3C%2Fg%3E%0A%20%3Cpath%20d%3D%22M0%20185c80-30%20149%2020%20232%208%20125-18%20168-31%20226-31%2041%200%2097%2026%20132%2017v36H0z%22%20fill%3D%22%233b6069%22%20opacity%3D%22.84%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20207c144-17%20224%2010%20356-10s184%200%20234%200%22%20fill%3D%22none%22%20stroke%3D%22%23f4d79f%22%20opacity%3D%22.55%22%2F%3E%0A%20%3Cpath%20fill%3D%22url%28%23t%29%22%20d%3D%22M0%200h590v215H0z%22%20opacity%3D%22.85%22%2F%3E%3C%2Fsvg%3E")}
 </style><style id="hero-contrast-v2">
 .wordmark{font-size:38px;letter-spacing:-1.2px}.nav-inner{padding-top:22px;padding-bottom:22px}
 .hero{background:#09283f;grid-template-columns:46% 54%}.hero-copy{color:#fffdf4;padding:42px 34px}.hero h1{color:#ffe53a}.hero .eyebrow{color:#9ce8e5}.hero-sub strong{color:#ffe53a}.hero-button{color:#09283f}.meet{border-top-color:#547080}.hero-art{background:#08b6bc;object-fit:contain;min-height:0;align-self:center;display:block}
@@ -346,76 +359,28 @@ ul{list-style:none;margin:0;padding:0}
     science: /planetarium|indoor-sky|leonids|robot|\bai\b|nuclear|nvidia|petrol|satellite|gas deep|science|technology|green-crackers/i,
     culture: /sabarimala|deepavali|diya|dhanteras|ganjifa|drishti|tanjore|agara?bathi|silk|shankara|dasara|ragi|inscription|pak-trial|darkest-night/i
   };
-  const hosts = new Set(['srinipresents.com', 'www.srinipresents.com', 'sriniurs.github.io']);
-  function siteURL(value, base, image = false) {
-    if (!value) return null;
-    try {
-      const url = new URL(value, base);
-      if (!/^https?:$/.test(url.protocol)) return null;
-      if (hosts.has(url.hostname)) return new URL(url.pathname + url.search, location.origin);
-      return url.origin === location.origin || (image && url.protocol === 'https:') ? url : null;
-    } catch { return null; }
-  }
-
-  // The reference supplies artwork for these existing stories only.
-  // Every other story still resolves its own share image without manual work.
-  const referenceArt = new Map([
-    ['/gold-fell/', 'gold'], ['/mysuru-second-ring/', 'ring'],
-    ['/kukkarahalli-lake/', 'lake'], ['/operate-on-a-baby-before-birth/', 'birth']
+  // Painted homepage art is independent of article HTML and social cards.
+  // Files for new stories are optional; the supplied card SVG stays when an image is missing.
+  const landscapeArt = new Map([
+    ['/gold-fell/', 'gold.webp'], ['/mysuru-second-ring/', 'ring.webp'],
+    ['/kukkarahalli-lake/', 'lake.webp'], ['/operate-on-a-baby-before-birth/', 'birth.webp']
   ]);
 
-  async function cover(card, eager = false) {
+  function cover(card, eager = false) {
     const art = card.querySelector('.card-art');
-    const url = siteURL(card.querySelector('a').href, location.href);
-    if (!art || !url || art.querySelector('img')) return;
-    const illustration = referenceArt.get(url.pathname);
-    const artwork = illustration && new URL('/assets/magazine/' + illustration + '.webp', location.origin).href;
-    const candidates = new Set(artwork ? [artwork] : []);
-    if (!artwork) await addMetadata();
-    async function addMetadata() {
-    try {
-      const response = await fetch(url, {signal: AbortSignal.timeout(4500)});
-      if (response.ok) {
-        // Parse only the head. Avoid loading article body media while reading metadata.
-        const head = (await response.text()).split(/<\/head\s*>/i, 1)[0];
-        const doc = new DOMParser().parseFromString(head, 'text/html');
-        for (const name of ['og:image:secure_url', 'og:image', 'twitter:image', 'twitter:image:src']) {
-          const meta = doc.querySelector(`meta[property="${name}"],meta[name="${name}"]`);
-          const found = siteURL(meta?.content, response.url || url, true);
-          if (found && !/^\/(?:og\.png|assets\/srini-presents-.*banner.*)$/i.test(found.pathname)) {
-            candidates.add(found.href);
-          }
-        }
-      }
-    } catch { /* Existing card artwork stays visible. */ }
-    }
-    const folder = new URL(url.href);
-    folder.pathname = folder.pathname.replace(/\/index\.html$/, '/').replace(/\/?$/, '/');
-    folder.search = '';
-    for (const name of ['og-share.jpg', 'og.png']) candidates.add(new URL(name, folder).href);
-
-    for (const src of candidates) {
-      const img = new Image();
-      img.alt = ''; // The adjacent headline names this linked story.
-      img.decoding = 'async';
-      if (eager) img.fetchPriority = 'high';
-      if (await new Promise(resolve => {
-        const timer = setTimeout(() => { img.removeAttribute('src'); resolve(false); }, 4500);
-        img.onload = () => { clearTimeout(timer); resolve(true); };
-        img.onerror = () => { clearTimeout(timer); resolve(false); };
-        img.src = src;
-      })) {
-        if (src === artwork) card.classList.add('reference-art');
-        art.append(img);
-        return;
-      }
-      if (src === artwork) {
-        const conventional = [...candidates].slice(1);
-        conventional.forEach(item => candidates.delete(item));
-        await addMetadata();
-        conventional.forEach(item => candidates.add(item));
-      }
-    }
+    const pathname = card.querySelector('a').pathname.replace(/\/index\.html$/, '/');
+    const key = pathname.replace(/\/$/, '').split('/').pop().replace(/\.html$/, '');
+    if (!art || !/^[a-z0-9-]+$/.test(key)) return;
+    const file = landscapeArt.get(pathname) || 'stories/' + key + '.webp';
+    const img = new Image();
+    img.alt = '';
+    img.decoding = 'async';
+    if (eager) img.fetchPriority = 'high';
+    img.onload = () => {
+      card.classList.add('reference-art');
+      art.append(img);
+    };
+    img.src = '/assets/magazine/' + file;
   }
 
   for (const card of cards) {
@@ -425,6 +390,8 @@ ul{list-style:none;margin:0;padding:0}
     if (!matches.length) matches.push('curiosity');
     card.dataset.topics = matches.join(' ');
     const primary = ['money','health','culture','science','local','india','curiosity'].find(key => matches.includes(key));
+    const art = card.querySelector('.card-art');
+    if (art) art.classList.add('magazine-scene', 'scene-' + primary);
     const meta = document.createElement('div');
     meta.className = 'story-meta';
     const label = document.createElement('span');
