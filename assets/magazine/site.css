@@ -143,11 +143,11 @@ ul{list-style:none;margin:0;padding:0}
 @media(max-width:900px){.story-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.story-grid .card-copy{padding-right:36px}.story-grid .card-copy::after{right:7px;width:24px;height:24px}.spotlight .card-copy h2{font-size:clamp(26px,4vw,40px)}}
 @media(max-width:660px){
   .mast-inner,.mag-nav-inner,.page,.site-footer{width:calc(100% - 28px)}
-  .mast-inner{display:flex;justify-content:flex-start;align-items:start;min-height:auto;gap:7px;padding:11px 0 3px 76px}
-  .palace{width:117px;top:12px;left:-25px;bottom:auto;right:auto;opacity:1}
-  .mast-wordmark{font-size:clamp(29px,9.2vw,46px);z-index:1;padding-bottom:0}
-  .tagline{order:0;position:relative;font-size:15px}
-  .mast-nav{width:calc(100% + 76px);margin-left:-76px;justify-content:space-between;gap:1px;font-size:15px}
+  .mast-inner{display:grid;grid-template-columns:clamp(62px,20vw,110px) minmax(0,1fr);grid-template-areas:"palace wordmark" "palace tagline" "navigation navigation";align-items:center;justify-content:normal;min-height:auto;gap:4px 10px;padding:11px 0 3px}
+  .palace{grid-area:palace;position:static;width:100%;height:auto;align-self:center;opacity:1;mask-image:none}
+  .mast-wordmark{grid-area:wordmark;font-size:clamp(28px,8.4vw,46px);z-index:1;padding-bottom:0}
+  .tagline{grid-area:tagline;order:0;position:relative;font-size:clamp(13px,3.7vw,18px);white-space:normal}
+  .mast-nav{grid-area:navigation;width:100%;margin:4px 0 0;justify-content:space-between;gap:1px;font-size:15px}
   .mast-nav>a,.mast-nav summary{min-height:42px;padding:6px 8px}.mast-nav [aria-current]{padding-inline:12px}
   .mast-nav .search-link svg{width:20px;height:20px}
   .topics{padding-bottom:6px}.topics :is(button,a){gap:5px;padding-inline:10px;min-height:36px}
@@ -166,9 +166,8 @@ ul{list-style:none;margin:0;padding:0}
   .sister,.sister.health{grid-template-columns:106px 1fr;min-height:94px}
 }
 @media(max-width:360px){
-  .mast-inner{padding-left:69px}
   .mast-wordmark{font-size:clamp(25px,8.8vw,30px)}
-  .mast-nav{width:calc(100% + 69px);margin-left:-69px;font-size:14px}
+  .mast-nav{font-size:14px}
   .mast-nav>a,.mast-nav summary{padding-inline:5px}
   .mast-nav [aria-current]{padding-inline:10px}
 }
