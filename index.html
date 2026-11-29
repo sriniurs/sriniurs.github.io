@@ -5,69 +5,93 @@
 <link rel="canonical" href="https://srinipresents.com/">
 <meta property="og:title" content="srini.presents — Stories for curious minds"><meta property="og:description" content="Big questions. Everyday stories. Explore with Zappy and Prof. Bolt."><meta property="og:image" content="https://srinipresents.com/assets/srini-presents-curiosity-banner-v2.jpg?v=20261108"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--cream:#fff9e7;--paper:#fffdf4;--navy:#09283f;--red:#bc2236;--turquoise:#08b6bc;--yellow:#ffe53a;--muted:#5b656b;--line:#dcd6c3;color-scheme:light}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.55 "Trebuchet MS",Arial,sans-serif}
-a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid var(--turquoise);outline-offset:5px}
-.skip-link{position:fixed;left:16px;top:-100px;z-index:99;background:white;padding:12px}.skip-link:focus{top:10px}
-.site-nav{border-bottom:1px solid var(--line);background:var(--cream)}
-.nav-inner{max-width:1200px;margin:auto;padding:18px 30px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.wordmark{font:bold italic 26px/1 Georgia,serif;letter-spacing:-1px;text-decoration:none;color:var(--red)}
-.nav-links{display:flex;gap:26px}.nav-links a{text-decoration:none;font-size:13px;font-weight:bold}.nav-links a:hover{text-decoration:underline}
-.page{max-width:1200px;margin:auto;padding:28px 30px 60px}
-.hero{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--navy);border-radius:18px;background:#fff4cd;overflow:hidden;box-shadow:5px 5px 0 var(--navy)}
-.hero-copy{padding:38px 34px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.eyebrow{margin:0 0 16px;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:900}
-h1{margin:0 0 18px;font:bold italic clamp(38px,4.5vw,60px)/1.03 Georgia,serif;letter-spacing:-2px;color:var(--red)}
-.hero-sub{font-size:17px;line-height:1.6;max-width:36ch;margin:0 0 22px}
-.hero-sub strong{color:var(--red)}.hero-art{width:100%;height:100%;min-height:350px;object-fit:cover;object-position:center}
-.hero-button{display:inline-flex;gap:24px;align-items:center;border:2px solid var(--navy);padding:10px 20px;background:var(--yellow);box-shadow:3px 3px 0 var(--navy);text-decoration:none;border-radius:6px;font-weight:bold;font-size:14px}
-.hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:390px}.hero-actions .hero-button{justify-content:space-between;padding-inline:10px;gap:5px;line-height:1.25}.hero-actions .hero-button b{flex:none}
-.hero-button:hover{background:#ffef7b}
-.meet{display:flex;gap:18px;margin-top:20px;padding-top:15px;border-top:1px solid #d9cda4;font-size:12px;flex-wrap:wrap}
-.meet p{margin:0}.meet b{display:block;font-size:14px}
-.section-intro{margin:36px 0 20px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:12px}
-.section-intro p{margin:0;font-size:12px;color:var(--muted)}.section-intro b{font-size:11px;letter-spacing:1.7px;text-transform:uppercase}
-.article-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:start}
-.article-layout>*{min-width:0}.tg-h{margin:0 0 18px;font:bold 27px/1.2 Georgia,serif;letter-spacing:-.5px}
-ul{list-style:none;padding:0;margin:0}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.story-card{position:relative;background:var(--paper);border:1px solid #d3cdb9;border-radius:12px;overflow:hidden;transition:transform .18s,box-shadow .18s}
-.story-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px #09283f12;border-color:var(--navy)}
-.story-card>a{display:block;text-decoration:none;height:100%}.card-art{height:150px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #09283f18;background-image:radial-gradient(#09283f18 .8px,transparent .8px);background-size:6px 6px}
-.art-0{background-color:#f4d68d}.art-1{background-color:#cde7df}.art-2{background-color:#d6e6ef}.art-3{background-color:#f2d8d6}
-.card-art svg{width:110px;height:110px;filter:drop-shadow(3px 4px 0 #fff9)}
-.card-copy{padding:39px 20px 18px}.card-copy h3{font:bold 21px/1.25 Georgia,serif;letter-spacing:-.3px;margin:0 0 10px}
-.card-copy p{font-size:13px;color:var(--muted);margin:0 0 18px;line-height:1.6}
-.read-link{font-weight:bold;font-size:12px;color:var(--red);display:flex;justify-content:space-between}
-.read-link b{font-size:18px;line-height:1}.story-date{position:absolute;top:164px;left:20px;font-size:11px;letter-spacing:.5px;color:var(--muted);pointer-events:none}
-.story-grid>.story-card:first-child{grid-column:1/-1}.story-grid>.story-card:first-child>a{display:grid;grid-template-columns:42% 58%}
-.story-grid>.story-card:first-child .card-art{height:100%;min-height:230px;border-bottom:0;border-right:1px solid #09283f18}
-.story-grid>.story-card:first-child .card-art svg{width:160px;height:160px}
-.story-grid>.story-card:first-child .card-copy{padding:48px 24px 24px}
-.story-grid>.story-card:first-child .card-copy h3{font-size:29px}.story-grid>.story-card:first-child .story-date{left:calc(42% + 24px);top:20px}
-aside{padding-top:2px}.older-articles{background:#fff4d4;border:1px solid #d9cda4;border-top:4px solid var(--navy);border-radius:6px;padding:18px}
-summary{cursor:pointer;font-weight:bold;line-height:1.5}.older-articles>summary{font: bold 20px/1.4 Georgia,serif}
-.archive-hint{font-size:12px;color:var(--muted);margin:12px 0 16px}.archive-topic{border-top:1px solid #d9cda4;padding:12px 0}
-.archive-topic>summary{font-size:13px}.archive-topic .story-card{border:0;border-radius:0;background:transparent;margin:12px 0;padding:0 0 12px;border-bottom:1px solid #d9cda4;overflow:visible;transform:none;box-shadow:none}
-.archive-topic .card-art,.archive-topic .card-copy p,.archive-topic .read-link{display:none}
-.archive-topic .card-copy{padding:0}.archive-topic .card-copy h3{font: bold 14px/1.5 "Trebuchet MS",Arial,sans-serif;margin:0 0 4px}
-.archive-topic .story-date{position:static;font-size:11px}.archive-topic a:hover h3{color:var(--red)}
-.archive-note{margin:18px 2px;font-size:12px;color:var(--muted);line-height:1.7}
-.site-footer{border-top:1px solid var(--line);margin-top:42px;padding:24px 0;display:flex;justify-content:space-between;gap:18px;color:var(--muted);font-size:12px}
-.site-footer b{font:bold italic 20px Georgia,serif;color:var(--red)}
-body>.page>ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-@media(max-width:950px){.article-layout{grid-template-columns:minmax(0,1fr) 225px;gap:20px}.hero-copy{padding:28px 26px}.hero-art{min-height:330px}.card-copy{padding-left:16px;padding-right:16px}.card-copy h3{font-size:19px}}
-@media(max-width:760px){.page{padding:20px 18px 36px}.nav-inner{padding:18px}.nav-links{gap:18px}.hero{grid-template-columns:1fr}.hero-copy{padding:28px}h1{font-size:48px}.hero-art{height:auto;min-height:0;aspect-ratio:3/2}.hero-sub{max-width:45ch}.article-layout{grid-template-columns:1fr;gap:30px}.section-intro{margin-top:30px}.section-intro p{max-width:24ch;text-align:right}.site-footer{flex-direction:column}body>.page>ul{grid-template-columns:1fr 1fr}}
-@media(max-width:450px){.wordmark{font-size:23px}.nav-links a{font-size:12px}.nav-links{gap:12px}.hero-copy{padding:24px}h1{font-size:43px}.story-grid{grid-template-columns:1fr}.story-grid>.story-card:first-child>a{display:block}.story-grid>.story-card:first-child .card-art{height:170px;min-height:0;border-right:0;border-bottom:1px solid #09283f18}.story-grid>.story-card:first-child .card-art svg{width:125px;height:125px}.story-grid>.story-card:first-child .card-copy{padding:39px 20px 20px}.story-grid>.story-card:first-child .card-copy h3{font-size:24px}.story-grid>.story-card:first-child .story-date{left:20px;top:184px}.card-art{height:155px}.story-date{top:169px}.card-copy h3{font-size:23px}.section-intro{align-items:start}.section-intro p{font-size:11px}body>.page>ul{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.story-card{transition:none}.story-card:hover{transform:none}}
-.division-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0 36px}.division-card{position:relative;display:flex;flex-direction:column;border:2px solid var(--navy);border-radius:13px;overflow:hidden;background:var(--paper);box-shadow:3px 3px 0 var(--navy);text-decoration:none}.division-card:hover .division-title{text-decoration:underline}.division-art{display:grid;place-items:center;background:var(--tile);border-bottom:2px solid var(--navy)}.division-art svg{display:block;width:100px;height:100px;padding:8px}.division-copy{display:block;padding:10px 30px 13px 12px}.division-title{display:block;font:bold 20px/1.12 Georgia,serif}.division-summary{display:block;font-size:13px;line-height:1.35;margin-top:6px}.division-arrow{position:absolute;right:10px;bottom:9px;font-weight:bold}.section-intro h2{margin:0;font:bold 24px/1.15 Georgia,serif}@media(max-width:840px){.division-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.division-grid>.division-card:nth-child(3){grid-column:1/-1}}@media(max-width:440px){.division-grid{gap:10px}.division-title{font-size:17px}.division-copy{padding:9px 22px 10px 9px}.division-art svg{width:74px;height:74px}.division-arrow{right:6px}.section-intro h2{font-size:20px}}
+:root{color-scheme:light;--paper:#f7f1e3;--white:#fffbef;--teal:#143d39;--ink:#20352f;--muted:#506159;--mustard:#e7b550;--rust:#8c3c29;--rule:#d9cdb5;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}
+:focus-visible{outline:3px solid #a64a32;outline-offset:4px}
+.skip-link{position:fixed;top:8px;left:12px;z-index:10001;padding:10px 14px;background:var(--white);transform:translateY(-200px)}.skip-link:focus{transform:none}
+.masthead{background:var(--teal);color:var(--white);border-top:3px solid var(--mustard)}
+.mast-inner,.mag-nav-inner,.page,.site-footer{width:min(1160px,calc(100% - 64px));margin-inline:auto}
+.mast-inner{min-height:170px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.mast-copy{padding-block:20px;position:relative;z-index:1}
+.kicker{display:block;margin:0;font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.mast-kicker{color:#f2cc7c}.mast-kicker span{margin-right:.35em}
+.masthead h1{font:normal clamp(44px,6vw,80px)/.99 var(--serif);letter-spacing:-.045em;margin:4px 0 8px}
+.masthead h1 a{text-decoration:none}.masthead h1 span{color:var(--mustard)}
+.tagline{margin:0;font:italic clamp(17px,2.3vw,25px)/1.3 var(--serif);color:#f3e8cc}
+.palace{display:block;width:clamp(200px,36vw,365px);flex:none;align-self:end}
+.mag-nav{background:var(--white);border-bottom:1px solid var(--rule)}
+.mag-nav-inner{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.topics{display:flex;min-width:0;overflow-x:auto;scrollbar-width:thin;padding-block:4px;gap:4px}
+.topics button,.utility a{white-space:nowrap;font-size:13px;font-weight:750;padding:10px 9px}
+.topics button{background:none;border:0;border-bottom:3px solid transparent}
+.topics button:hover,.utility a:hover{color:var(--rust)}
+.topics button:focus-visible{outline-offset:-3px}
+.topics button[aria-pressed="true"]{border-color:#b67612;color:var(--teal)}
+.utility{display:flex;flex:none}.utility a{text-decoration:none}
+.page{padding:30px 0 42px;scroll-margin-top:56px}
+ul{list-style:none;margin:0;padding:0}
+.feature{border:1px solid var(--rule);background:var(--white);position:relative}
+.feature-label{position:absolute;left:0;top:0;z-index:1;background:var(--mustard);color:#24352d;padding:9px 15px}
+.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.story-card{position:relative;border:1px solid var(--rule);background:var(--white);min-width:0}
+.story-card>a{display:flex;flex-direction:column;height:100%;text-decoration:none}
+.story-card>a:hover h3,.story-card>a:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.14em}
+.card-art{position:relative;display:grid;place-items:center;overflow:hidden;aspect-ratio:1.9;background:#e6dbc0;background-image:radial-gradient(#69583835 .8px,transparent .8px);background-size:7px 7px}
+.art-0{background-color:#efdb9c}.art-1{background-color:#cde1d5}.art-2{background-color:#d5e2e5}.art-3{background-color:#e8d5bc}.art-4{background-color:#f0d6bc}.art-5{background-color:#ded8e9}
+.card-art svg{width:clamp(65px,30%,120px);height:auto}
+.card-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fbf5e6}
+.card-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:15px 18px 19px}
+.story-meta{display:flex;flex-wrap:wrap;gap:2px 9px;margin:0 0 8px;font-size:11px;font-weight:700;color:var(--muted)}
+.story-topic{color:var(--rust);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.story-card>.story-date{display:block;margin:0 18px 12px;font-size:11px;color:var(--muted)}
+.card-copy h3,.card-copy h2{font:bold clamp(22px,2.2vw,30px)/1.12 var(--serif);letter-spacing:-.025em;margin:0 0 9px;color:var(--teal);overflow-wrap:break-word}
+.card-copy p{margin:0 0 14px;color:var(--muted)}
+.read-link{display:inline-flex;gap:12px;align-items:center;margin-top:auto;color:var(--rust);font-size:13px;font-weight:800}
+.spotlight .story-card{border:0}
+.spotlight .story-card>a{display:grid;grid-template-columns:1.25fr 1fr}
+.spotlight .card-art{height:100%;min-height:330px;aspect-ratio:auto}
+.spotlight .card-copy{justify-content:center;padding:clamp(22px,3.1vw,39px)}
+.spotlight .card-copy h2{font-size:clamp(32px,3.45vw,48px)}
+.spotlight .read-link{margin-top:4px;background:var(--teal);color:var(--white);padding:10px 14px}
+.section-intro{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:30px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--rule);scroll-margin-top:65px}
+.section-intro .kicker{color:var(--rust)}
+.section-intro h2,.sisters h2{font:normal clamp(26px,3.3vw,40px)/1.1 var(--serif);color:var(--teal);margin:3px 0 0}
+.section-intro>a,.feed-actions a{font-size:13px;font-weight:750;color:var(--teal);white-space:nowrap}
+[id]{scroll-margin-top:60px}.feed-status{margin:0}.feed-status:not(:empty){margin-bottom:12px;color:var(--muted)}
+.feed-actions{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:22px}
+.feed-actions button{background:var(--white);border:1px solid var(--teal);padding:8px 13px;font-weight:700}
+.sisters{margin-top:36px;border-top:1px solid var(--rule);padding-top:23px}.sisters h2{margin-bottom:14px}
+.sister-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sister{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:15px;text-decoration:none;padding:19px;border:1px solid #c38568;color:#572e23;background:#f1ded2}
+.sister.health{color:#173e36;background:#deebe1;border-color:#8eaa98}
+.sister:hover strong{text-decoration:underline}.sister strong{display:block;font:normal 30px/1.15 var(--serif);margin:4px 0}
+.sister-icon{display:grid;place-items:center;width:44px;height:44px;border:1px solid currentColor;border-radius:50%;font-size:22px}.sister-arrow{align-self:start}
+.site-footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;justify-content:space-between;padding:18px 0 25px;border-top:1px solid var(--rule);color:var(--muted)}
+.footer-brand{font:bold 22px var(--serif);text-decoration:none;color:var(--teal)}
+@media(max-width:900px){.story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){
+  .mast-inner,.mag-nav-inner,.page,.site-footer{width:calc(100% - 32px)}
+  .mast-inner{display:block;position:relative;min-height:125px;overflow:hidden}
+  .mast-copy{padding-block:16px 19px}.mast-kicker{font-size:9px;letter-spacing:.1em}
+  .masthead h1{font-size:clamp(40px,10.8vw,62px)}.tagline{font-size:16px}
+  .palace{position:absolute;bottom:0;right:-28px;width:200px;opacity:.36}
+  .mag-nav-inner{display:flex;flex-direction:column;align-items:stretch;gap:0}.utility{justify-content:flex-end;border-top:1px solid var(--rule)}
+  .utility a{padding-block:7px}.page{padding-top:18px}
+  .story-grid,.sister-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .spotlight .story-card>a{display:flex}
+  .spotlight .card-art{min-height:0;height:auto;aspect-ratio:1.9}
+  .spotlight .card-copy h2{max-width:none}
+  .section-intro>a{font-size:12px}
+}
 </style><style id="hero-contrast-v2">
 .wordmark{font-size:38px;letter-spacing:-1.2px}.nav-inner{padding-top:22px;padding-bottom:22px}
 .hero{background:#09283f;grid-template-columns:46% 54%}.hero-copy{color:#fffdf4;padding:42px 34px}.hero h1{color:#ffe53a}.hero .eyebrow{color:#9ce8e5}.hero-sub strong{color:#ffe53a}.hero-button{color:#09283f}.meet{border-top-color:#547080}.hero-art{background:#08b6bc;object-fit:contain;min-height:0;align-self:center;display:block}
 @media(max-width:950px){.hero-copy{padding:30px 26px}.hero h1{font-size:48px}}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.hero-copy{padding:30px 28px}.hero-art{aspect-ratio:3/2}.wordmark{font-size:34px}.nav-inner{padding-top:20px;padding-bottom:20px}}
 @media(max-width:450px){.wordmark{font-size:31px;letter-spacing:-1px}.nav-inner{gap:12px;flex-wrap:wrap}.nav-links{gap:16px}.hero-copy{padding:28px 24px}.hero h1{font-size:43px}}
-</style><style id="brand-ribbon">.wordmark{display:block;line-height:0;width:320px;max-width:62vw;flex:0 1 320px}.wordmark svg{display:block;width:100%;height:auto;overflow:visible}.nav-inner{padding-top:14px;padding-bottom:14px}@media(max-width:760px){.wordmark{width:280px;flex-basis:280px;max-width:64vw}}@media(max-width:450px){.wordmark{width:240px;flex-basis:240px;max-width:100%}.nav-inner{gap:14px}.nav-links{margin-left:auto}}</style><style id="flush-hero-art">.hero-art{align-self:stretch;height:100%;object-fit:cover;object-position:center;min-height:100%}@media(max-width:760px){.hero-art{height:auto;min-height:0;aspect-ratio:3/2}}</style><style id="ribbon-top-space">.nav-inner{padding-top:22px}@media(max-width:760px){.nav-inner{padding-top:22px}}</style><style id="brand-logo">.brand{display:inline-flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0 0 14px}.brand img{display:block;width:210px;max-width:70vw;height:auto;background:#ebeae0;border:3px solid #151515;border-radius:14px;padding:6px 10px;box-shadow:4px 4px 0 #151515}.brand .tagline{margin:0!important}.wordmark img.brand-mark{display:block;height:92px;width:auto;margin:-6px 0}@media(max-width:640px){.brand img{width:180px}.wordmark img.brand-mark{height:66px;margin:-4px 0}}</style><style id="ortho-nav">.nav-links{flex-wrap:wrap}@media(max-width:450px){.nav-links{margin-left:0}}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://srinipresents.com/#organization","name":"srini.presents","url":"https://srinipresents.com/","logo":"https://srinipresents.com/assets/brand/logo-clear.png"}</script>
+</style><style id="brand-ribbon">.wordmark{display:block;line-height:0;width:320px;max-width:62vw;flex:0 1 320px}.wordmark svg{display:block;width:100%;height:auto;overflow:visible}.nav-inner{padding-top:14px;padding-bottom:14px}@media(max-width:760px){.wordmark{width:280px;flex-basis:280px;max-width:64vw}}@media(max-width:450px){.wordmark{width:240px;flex-basis:240px;max-width:100%}.nav-inner{gap:14px}.nav-links{margin-left:auto}}</style><style id="flush-hero-art">.hero-art{align-self:stretch;height:100%;object-fit:contain;background:#fbf5e6;object-position:center;min-height:100%}@media(max-width:760px){.hero-art{height:auto;min-height:0;aspect-ratio:3/2}}</style><style id="ribbon-top-space">.nav-inner{padding-top:22px}@media(max-width:760px){.nav-inner{padding-top:22px}}</style><style id="brand-logo">.brand{display:inline-flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0 0 14px}.brand img{display:block;width:210px;max-width:70vw;height:auto;background:#ebeae0;border:3px solid #151515;border-radius:14px;padding:6px 10px;box-shadow:4px 4px 0 #151515}.brand .tagline{margin:0!important}.wordmark img.brand-mark{display:block;height:92px;width:auto;margin:-6px 0}@media(max-width:640px){.brand img{width:180px}.wordmark img.brand-mark{height:66px;margin:-4px 0}}</style><style id="ortho-nav">.nav-links{flex-wrap:wrap}@media(max-width:450px){.nav-links{margin-left:0}}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://srinipresents.com/#organization","name":"srini.presents","url":"https://srinipresents.com/","logo":"https://srinipresents.com/assets/brand/logo-clear.png"}</script>
 </head><body>
 <!-- sitenav:auto --><link rel="stylesheet" href="/assets/reader-navigation.css">
 <div class="sr-reader-slot"><nav class="sr-reader-bar" aria-label="Reader navigation">
@@ -77,12 +101,54 @@ body>.page>ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 </nav></div>
 <script defer src="/assets/reader-navigation.js"></script>
 <!-- /sitenav:auto -->
-<a class="skip-link" href="#everyday-curiosity">Skip to articles</a>
-<nav class="site-nav" aria-label="Main navigation"><div class="nav-inner"><a class="wordmark" href="/" aria-label="srini.presents home"><img data-brand-logo class="brand-mark" src="/assets/brand/logo-clear.png" alt="srini.presents" width="560" height="257"></a><div class="nav-links"><a href="https://bhakti.srinipresents.com/">Bhakti Library</a><a href="https://health.srinipresents.com/">Health</a><a href="/archive/">Archive</a><a href="/about/">About</a></div></div></nav>
-<div class="page">
-<header class="hero"><div class="hero-copy"><p class="eyebrow">A little curiosity goes a long way</p><h1>Big questions.<br>Everyday stories.</h1><p class="hero-sub">Explore the world with <strong>Zappy</strong> and <strong>Prof. Bolt</strong> — one colourful story at a time.</p><div class="meet"><p><b>Zappy</b>The curious learner</p><p><b>Prof. Bolt</b>The friendly explainer</p></div></div><img class="hero-art" src="/assets/srini-presents-curiosity-banner-v2.jpg?v=20261108" width="1536" height="1024" alt="Zappy explores a globe with a magnifying glass while Prof. Bolt explains beside an open book, against a bright turquoise background." fetchpriority="high"></header>
-<div class="section-intro" id="everyday-curiosity"><h2>Everyday Curiosity</h2><p>Pick a story. Follow your curiosity.</p></div>
-<ul>
+<a class="skip-link" href="#featured">Skip to stories</a>
+<header class="masthead">
+  <div class="mast-inner">
+    <div class="mast-copy">
+      <p class="kicker mast-kicker"><span aria-hidden="true">✦</span> An illustrated magazine from Mysuru</p>
+      <h1><a href="/">srini<span>.</span>presents</a></h1>
+      <p class="tagline">The Whole Story, Simply Told.</p>
+    </div>
+    <svg class="palace" viewBox="0 0 380 150" aria-hidden="true" focusable="false">
+      <circle cx="287" cy="43" r="27" fill="#e9b64c" opacity=".85"/>
+      <path d="M5 111Q64 46 120 99Q154 66 193 98Q252 59 289 93Q328 69 378 107V143H5Z" fill="#1b5350"/>
+      <g fill="#174340" stroke="#e9b64c" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M24 132h332M45 132v-28h39V85h37v20h33V75h16V52h40v23h16v30h33V85h37v19h39v28Z"/>
+        <path d="M78 85q5-14 12-19q9-7 12-18q3 11 12 18q7 5 12 19Zm176 0q5-14 12-19q9-7 12-18q3 11 12 18q7 5 12 19ZM164 52q5-16 15-24q8-7 11-22q3 15 11 22q10 8 15 24Z"/>
+        <path d="M45 108h109m72 0h109M155 78h71m-63 18h54M57 131v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m78 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m-146 0v-18q13-22 26 0v18m-15-56V62q2-5 4 0v13M98 100v-8q4-6 8 0v8m168 0v-8q4-6 8 0v8" fill="none"/>
+      </g>
+      <path d="M10 141h360M28 147h324" fill="none" stroke="#e9b64c" stroke-width="1" opacity=".55"/>
+      <path d="M50 53h12m-6-6v12m274-3h12m-6-6v12m-201-25h8m-4-4v8" stroke="#e9b64c" stroke-width="1.3"/>
+    </svg>
+  </div>
+</header>
+<nav class="mag-nav" aria-label="Magazine navigation">
+  <div class="mag-nav-inner">
+    <div class="topics" id="topics" role="group" aria-label="Filter previous stories" hidden>
+      <button type="button" data-topic="all" aria-pressed="true">All stories</button>
+      <button type="button" data-topic="local" aria-pressed="false">Mysuru &amp; Karnataka</button>
+      <button type="button" data-topic="india" aria-pressed="false">India</button>
+      <button type="button" data-topic="money" aria-pressed="false">Money</button>
+      <button type="button" data-topic="health" aria-pressed="false">Health</button>
+      <button type="button" data-topic="science" aria-pressed="false">Science &amp; AI</button>
+      <button type="button" data-topic="culture" aria-pressed="false">Culture</button>
+      <button type="button" data-topic="curiosity" aria-pressed="false">Curiosity</button>
+    </div>
+    <div class="utility"><a href="/archive/">Archive</a></div>
+  </div>
+</nav>
+<main class="page" id="featured" tabindex="-1">
+  <section class="feature" aria-label="Latest story" hidden>
+    <p class="kicker feature-label">Latest story</p>
+    <ul class="spotlight" id="spotlight"></ul>
+  </section>
+  <div class="section-intro" id="recent">
+    <div><p class="kicker">The reading room</p><h2 id="everyday-curiosity">Recent stories</h2></div>
+    <a href="/archive/">Full archive <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="feed-status" id="feed-status" role="status"></p>
+
+<ul id="story-feed" class="story-grid">
 <li class="story-card" data-queue-number="35"><a href="/gold-fell/"><div class="card-art art-4"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><rect x="12" y="62" width="32" height="15" rx="3" fill="#ffd56f"/><rect x="51" y="62" width="32" height="15" rx="3" fill="#ffd56f"/><rect x="32" y="47" width="32" height="15" rx="3" fill="#ffe69c"/><path d="M15 20l21 11 15-7 29 16m-13 0h13V28" fill="none"/></g></svg></div><div class="card-copy"><h3>Gold Fell 26%. What Happened to the Safest Investment?</h3><p>Why gold rose, what drove the fall, and why prices in India moved differently.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">29 Nov 2026</span></li>
 
 <li class="story-card" data-queue-number="34"><a href="/mysuru-second-ring/"><div class="card-art art-0"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="35" fill="#ffd23f"/><circle cx="50" cy="50" r="22" fill="#fff"/><path d="M50 15v13m0 44v13M15 50h13m44 0h13"/><circle cx="50" cy="50" r="6" fill="#0f766e"/></g></svg></div><div class="card-copy"><h3>Why Is Mysuru Building a Second Ring Around Itself?</h3><p>A 105-km Peripheral Ring Road is planned. What will it change for the city and the land around it?</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">28 Nov 2026</span></li>
@@ -165,44 +231,160 @@ body>.page>ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 <li class="story-card"><a href="/smaller-houses/"><div class="card-art art-1"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><path d="M14 48L50 18L86 48" fill="#e63946"/><path d="M22 46V86H78V46" fill="#ffd23f"/><rect x="40" y="62" width="20" height="24" fill="#1f7ad1"/></g></svg></div><div class="card-copy"><h3>Why Do Indian Houses Keep Getting Smaller?</h3><p>Carpet area, price per square foot and the sofa test: why your budget buys less space.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">30 Oct 2026</span></li>
 <li class="story-card"><a href="/banana-peel/"><div class="card-art art-0"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><path d="M20 70Q40 90 74 64Q52 70 34 40Z" fill="#ffd23f"/><path d="M34 40L28 30" stroke-width="5"/><path d="M14 86H86" /></g></svg></div><div class="card-copy"><h3>What Happens to Your Banana Peel After the Garbage Truck Leaves?</h3><p>One Mysuru banana peel, followed from the kitchen caddy to a handful of compost.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">29 Oct 2026</span></li>
 </ul>
+<div class="feed-actions" id="older-articles"><button type="button" id="more-stories" hidden>Show more stories</button><a href="/archive/">Browse the archive <span aria-hidden="true">↗</span></a></div>
+<section class="sisters" aria-labelledby="sisters-title">
+<h2 id="sisters-title">More from srini.presents</h2>
+<div class="sister-grid">
+<a class="sister bhakti" href="https://bhakti.srinipresents.com/"><span class="sister-icon" aria-hidden="true">✺</span><span><span class="kicker">Tradition &amp; devotion</span><strong>Bhakti Library</strong><span>Explore temples, festivals and devotional traditions.</span></span><span class="sister-arrow" aria-hidden="true">↗</span></a>
+<a class="sister health" href="https://health.srinipresents.com/"><span class="sister-icon" aria-hidden="true">✚</span><span><span class="kicker">Medicine &amp; wellbeing</span><strong>Health</strong><span>Clear explanations for everyday health questions.</span></span><span class="sister-arrow" aria-hidden="true">↗</span></a>
+</div>
+</section>
 <script id="theme-groups-js">
-(function(){
- var source=document.querySelector('.page>ul');if(!source)return;
- var articles=Array.prototype.slice.call(source.children);
- var layout=document.createElement('main');layout.className='article-layout';
- var recent=document.createElement('section');recent.id='recent';recent.setAttribute('aria-labelledby','recent-heading');
- var heading=document.createElement('h2');heading.id='recent-heading';heading.className='tg-h';heading.textContent='Recent 7 articles';recent.appendChild(heading);
- var list=document.createElement('ul');list.className='story-grid';articles.slice(0,7).forEach(function(li){list.appendChild(li);});recent.appendChild(list);layout.appendChild(recent);
- var older=articles.slice(7);
- if(older.length){
-  var sidebar=document.createElement('aside');sidebar.setAttribute('aria-label','Older articles');
-  var archive=document.createElement('details');archive.className='older-articles';archive.id='older-articles';
-  var summary=document.createElement('summary');summary.textContent='Older articles ('+older.length+')';archive.appendChild(summary);
-  var hint=document.createElement('p');hint.className='archive-hint';hint.textContent='Browse earlier stories by month.';archive.appendChild(hint);
-  var groups={};
-  var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  older.forEach(function(li){
-   var text=(li.querySelector('span')||{}).textContent||'';
-   var match=text.match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);
-   var month=match?months.findIndex(function(name){return name.slice(0,3).toLowerCase()===match[2].slice(0,3).toLowerCase();}):-1;
-   var key=month>=0?match[3]+'-'+String(month+1).padStart(2,'0'):'0000-00';
-   var label=month>=0?months[month]+' '+match[3]:'Undated articles';
-   if(!groups[key])groups[key]={label:label,items:[]};
-   groups[key].items.push({li:li,day:match?Number(match[1]):0});
+(() => {
+  // The publisher prepends to this one direct .page > ul; never read pending queue entries.
+  const feed = document.querySelector('.page > ul');
+  const cards = [...feed.children].filter(card => card.matches('.story-card') && card.querySelector('.card-copy h3'));
+  if (!cards.length) return;
+
+  const topics = document.querySelector('#topics');
+  const buttons = [...topics.querySelectorAll('button')];
+  const labels = Object.fromEntries(buttons.map(button => [button.dataset.topic, button.textContent]));
+  const themes = {
+    local: /mysur|mysore|karnataka|bengaluru|kukkarahalli|chamundi|coorg|bandipur|white-roads|street-flood|trin-trin|palace-to-pixels|milk-rupee|zoo-kitchen/i,
+    india: /india|parliament|census|voter|delhi|helmet/i,
+    money: /gold|mutual-fund|rupee|crore|plastic-notes|polymer|pension|inflation|hospital-bill|lpg-cavern-storage-cost|four-fs|smaller-houses|singles-day/i,
+    health: /surgery|surgic|knee|mosquito|myopia|glasses|diabet|hospital|laddoo|doctor|before-birth|fetal|wellbeing/i,
+    science: /planetarium|indoor-sky|leonids|robot|\bai\b|nuclear|nvidia|petrol|satellite|gas deep|science|technology|green-crackers/i,
+    culture: /sabarimala|deepavali|diya|dhanteras|ganjifa|drishti|tanjore|agara?bathi|silk|shankara|dasara|ragi|inscription|pak-trial|darkest-night/i
+  };
+  const hosts = new Set(['srinipresents.com', 'www.srinipresents.com', 'sriniurs.github.io']);
+  function siteURL(value, base, image = false) {
+    if (!value) return null;
+    try {
+      const url = new URL(value, base);
+      if (!/^https?:$/.test(url.protocol)) return null;
+      if (hosts.has(url.hostname)) return new URL(url.pathname + url.search, location.origin);
+      return url.origin === location.origin || (image && url.protocol === 'https:') ? url : null;
+    } catch { return null; }
+  }
+
+  async function cover(card, eager = false) {
+    const art = card.querySelector('.card-art');
+    const url = siteURL(card.querySelector('a').href, location.href);
+    if (!art || !url || art.querySelector('img')) return;
+    const candidates = new Set();
+    try {
+      const response = await fetch(url, {signal: AbortSignal.timeout(4500)});
+      if (response.ok) {
+        // Parse only the head. Avoid loading article body media while reading metadata.
+        const head = (await response.text()).split(/<\/head\s*>/i, 1)[0];
+        const doc = new DOMParser().parseFromString(head, 'text/html');
+        for (const name of ['og:image:secure_url', 'og:image', 'twitter:image', 'twitter:image:src']) {
+          const meta = doc.querySelector(`meta[property="${name}"],meta[name="${name}"]`);
+          const found = siteURL(meta?.content, response.url || url, true);
+          if (found && !/^\/(?:og\.png|assets\/srini-presents-.*banner.*)$/i.test(found.pathname)) {
+            candidates.add(found.href);
+          }
+        }
+      }
+    } catch { /* Existing card artwork stays visible. */ }
+    const folder = new URL(url.href);
+    folder.pathname = folder.pathname.replace(/\/index\.html$/, '/').replace(/\/?$/, '/');
+    folder.search = '';
+    for (const name of ['og-share.jpg', 'og.png']) candidates.add(new URL(name, folder).href);
+
+    for (const src of candidates) {
+      const img = new Image();
+      img.alt = ''; // The adjacent headline names this linked story.
+      img.decoding = 'async';
+      if (eager) img.fetchPriority = 'high';
+      if (await new Promise(resolve => {
+        const timer = setTimeout(() => { img.removeAttribute('src'); resolve(false); }, 4500);
+        img.onload = () => { clearTimeout(timer); resolve(true); };
+        img.onerror = () => { clearTimeout(timer); resolve(false); };
+        img.src = src;
+      })) {
+        art.append(img);
+        return;
+      }
+    }
+  }
+
+  for (const card of cards) {
+    const link = card.querySelector('a');
+    const title = card.querySelector('h3').textContent;
+    const matches = Object.keys(themes).filter(key => themes[key].test(link.pathname + ' ' + title));
+    if (!matches.length) matches.push('curiosity');
+    card.dataset.topics = matches.join(' ');
+    const primary = ['money','health','culture','science','local','india','curiosity'].find(key => matches.includes(key));
+    const meta = document.createElement('div');
+    meta.className = 'story-meta';
+    const label = document.createElement('span');
+    label.className = 'story-topic';
+    label.textContent = labels[primary];
+    meta.append(label);
+    const date = card.querySelector('.story-date');
+    if (date) meta.append(date);
+    card.querySelector('.card-copy').prepend(meta);
+  }
+
+  const [latest, ...previous] = cards;
+  const headline = latest.querySelector('h3');
+  const featuredTitle = document.createElement('h2');
+  featuredTitle.textContent = headline.textContent.trim();
+  headline.replaceWith(featuredTitle);
+  document.querySelector('#spotlight').append(latest);
+  document.querySelector('.feature').hidden = false;
+  cover(latest, true);
+
+  const loaded = new WeakSet();
+  function loadCover(card) {
+    if (loaded.has(card)) return;
+    loaded.add(card);
+    cover(card);
+  }
+  const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      observer.unobserve(entry.target);
+      loadCover(entry.target);
+    }
+  }, {rootMargin: '280px'}) : null;
+  const more = document.querySelector('#more-stories');
+  const heading = document.querySelector('#everyday-curiosity');
+  const status = document.querySelector('#feed-status');
+  let selected = 'all';
+  let limit = 6;
+
+  function render(expanding = false) {
+    const matching = previous.filter(card => selected === 'all' || card.dataset.topics.split(' ').includes(selected));
+    const visible = new Set(matching.slice(0, limit));
+    const firstNew = expanding ? matching[limit - 6] : null;
+    for (const card of previous) {
+      card.hidden = !visible.has(card);
+      if (card.hidden) observer?.unobserve(card);
+      else if (observer) observer.observe(card);
+      else loadCover(card);
+    }
+    heading.textContent = selected === 'all' ? 'Recent stories' : labels[selected];
+    status.textContent = !matching.length ? 'No previous stories in this category yet.' :
+      selected === 'all' && !expanding ? '' : `Showing ${visible.size} of ${matching.length} previous stories.`;
+    more.hidden = matching.length <= limit;
+    firstNew?.querySelector('a')?.focus();
+  }
+  for (const button of buttons) button.addEventListener('click', () => {
+    selected = button.dataset.topic;
+    limit = 6;
+    buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    render();
+    document.querySelector('#recent').scrollIntoView();
   });
-  Object.keys(groups).sort().reverse().forEach(function(key){
-   var group=groups[key];
-   var section=document.createElement('details');section.className='archive-topic';
-   section.style.setProperty('--c','#f3e1a6');
-   var title=document.createElement('summary');title.textContent=group.label+' ('+group.items.length+')';section.appendChild(title);
-   var items=document.createElement('ul');group.items.sort(function(a,b){return b.day-a.day;}).forEach(function(item){items.appendChild(item.li);});section.appendChild(items);archive.appendChild(section);
-  });
-  sidebar.appendChild(archive);var note=document.createElement('p');note.className='archive-note';note.textContent='Good stories are always worth revisiting. Open a month to explore earlier reads.';sidebar.appendChild(note);layout.appendChild(sidebar);
- }
- source.parentNode.insertBefore(layout,source);source.remove();
+  more.addEventListener('click', () => { limit += 6; render(true); });
+  topics.hidden = false;
+  render();
 })();
 </script>
-<footer class="site-footer"><b>srini.presents</b><div>Stay curious. There’s always another story. · <a href="/about/">About</a></div></footer>
-</div>
+</main>
+<footer class="site-footer"><a class="footer-brand" href="/">srini.presents</a><span>Made in Mysuru · Stay curious.</span><a href="/about/">About</a></footer>
 <script data-goatcounter="https://sriniurs.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
