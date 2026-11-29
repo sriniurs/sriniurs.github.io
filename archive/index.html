@@ -4,7 +4,7 @@
 <meta name="description" content="Explore everyday ideas with Zappy and Prof. Bolt. Illustrated stories from Srini Presents, with recent articles and an archive by month.">
 <link rel="canonical" href="https://srinipresents.com/archive/">
 <meta property="og:title" content="srini.presents — Stories for curious minds"><meta property="og:description" content="Big questions. Everyday stories. Explore with Zappy and Prof. Bolt."><meta property="og:image" content="https://srinipresents.com/assets/srini-presents-comic-banner.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/magazine/site.css">
+<link rel="stylesheet" href="/assets/magazine/site.css?v=topic-library">
 </head><body>
 <!-- sitenav:auto --><link rel="stylesheet" href="/assets/reader-navigation.css">
 <div class="sr-reader-slot"><nav class="sr-reader-bar" aria-label="Reader navigation">
@@ -18,12 +18,12 @@
 <header class="masthead">
   <div class="mast-inner">
     <img class="palace" src="/assets/magazine/palace.webp" alt="" width="266" height="99">
-    <a class="mast-wordmark" href="/">srini presents</a>
+    <a class="mast-wordmark" href="/">srini.presents</a>
     <p class="tagline">The Whole Story, Simply Told.</p>
     <nav class="mast-nav" aria-label="Main navigation">
       <a href="/">Home</a>
       <details class="explore-menu"><summary>Explore <span aria-hidden="true">⌄</span></summary>
-        <div class="explore-links"><span class="explore-label">Explore by topic</span><div class="explore-topics"><a href="/?topic=local#recent">Mysuru &amp; Karnataka</a><a href="/?topic=india#recent">India</a><a href="/?topic=money#recent">Money</a><a href="/?topic=health#recent">Health</a><a href="/?topic=science#recent">Science &amp; AI</a><a href="/?topic=culture#recent">Culture</a><a href="/?topic=curiosity#recent">Curiosity</a><a href="/?topic=all#recent">All stories</a></div><a class="explore-archive" href="/archive/#older-articles">Browse by month <span aria-hidden="true">→</span></a></div>
+        <div class="explore-links"><a class="explore-label" href="/explore/">Explore all topics <span aria-hidden="true">→</span></a><div class="explore-topics"><a href="/explore/?topic=local">Mysuru &amp; Karnataka</a><a href="/explore/?topic=india">India</a><a href="/explore/?topic=money">Money</a><a href="/explore/?topic=health">Health</a><a href="/explore/?topic=science">Science &amp; AI</a><a href="/explore/?topic=culture">Culture</a><a href="/explore/?topic=curiosity">Curiosity</a><a href="/explore/?topic=all">All stories</a></div><a class="explore-archive" href="/archive/#older-articles">Browse by month <span aria-hidden="true">→</span></a></div>
       </details>
       <a href="/archive/" aria-current="page">Archive</a><a href="/about/">About</a>
       <a class="search-link" href="/search/" aria-label="Search"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7.5"/><path d="m17 17 7 7"/></svg></a>
@@ -115,52 +115,65 @@
 <li class="story-card"><a href="/smaller-houses/"><div class="card-art art-1"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><path d="M14 48L50 18L86 48" fill="#e63946"/><path d="M22 46V86H78V46" fill="#ffd23f"/><rect x="40" y="62" width="20" height="24" fill="#1f7ad1"/></g></svg></div><div class="card-copy"><h3>Why Do Indian Houses Keep Getting Smaller?</h3><p>Carpet area, price per square foot and the sofa test: why your budget buys less space.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">30 Oct 2026</span></li>
 <li class="story-card"><a href="/banana-peel/"><div class="card-art art-0"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><path d="M20 70Q40 90 74 64Q52 70 34 40Z" fill="#ffd23f"/><path d="M34 40L28 30" stroke-width="5"/><path d="M14 86H86" /></g></svg></div><div class="card-copy"><h3>What Happens to Your Banana Peel After the Garbage Truck Leaves?</h3><p>One Mysuru banana peel, followed from the kitchen caddy to a handful of compost.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">29 Oct 2026</span></li>
 </ul>
-<script src="/assets/magazine/site.js"></script>
+<script src="/assets/magazine/site.js?v=topic-library"></script>
 <script id="theme-groups-js">
-(function(){
- var source=document.querySelector('.page>ul');if(!source)return;
- var articles=Array.prototype.slice.call(source.children);
- var layout=document.createElement('div');layout.className='article-layout';
- var recent=document.createElement('section');recent.id='recent';recent.setAttribute('aria-labelledby','recent-heading');
- var heading=document.createElement('h2');heading.id='recent-heading';heading.className='tg-h';heading.textContent='Recent stories';recent.appendChild(heading);
- var list=document.createElement('ul');list.className='story-grid';articles.slice(0,7).forEach(function(li){
-   const date = li.querySelector('.story-date');
-   if (date) li.querySelector('.card-copy').prepend(date);
-   list.appendChild(li);
-   window.magazineCover?.(li);
- });recent.appendChild(list);layout.appendChild(recent);
- var older=articles.slice(7);
- if(older.length){
-  var sidebar=document.createElement('aside');sidebar.setAttribute('aria-label','Older articles');
-  var archive=document.createElement('details');archive.className='older-articles';archive.id='older-articles';
-  var summary=document.createElement('summary');summary.textContent='Older articles ('+older.length+')';archive.appendChild(summary);
-  var hint=document.createElement('p');hint.className='archive-hint';hint.textContent='Browse earlier stories by month.';archive.appendChild(hint);
-  var groups={};
-  var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  older.forEach(function(li){
-   var text=(li.querySelector('.story-date')||{}).textContent||'';
-   var match=text.match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);
-   var month=match?months.findIndex(function(name){return name.slice(0,3).toLowerCase()===match[2].slice(0,3).toLowerCase();}):-1;
-   var key=month>=0?match[3]+'-'+String(month+1).padStart(2,'0'):'0000-00';
-   var label=month>=0?months[month]+' '+match[3]:'Undated articles';
-   if(!groups[key])groups[key]={label:label,items:[]};
-   groups[key].items.push({li:li,day:match?Number(match[1]):0});
-  });
-  Object.keys(groups).sort().reverse().forEach(function(key){
-   var group=groups[key];
-   var section=document.createElement('details');section.className='archive-topic';
-   section.style.setProperty('--c','#f3e1a6');
-   var title=document.createElement('summary');title.textContent=group.label+' ('+group.items.length+')';section.appendChild(title);
-   var items=document.createElement('ul');group.items.sort(function(a,b){return b.day-a.day;}).forEach(function(item){items.appendChild(item.li);});section.appendChild(items);archive.appendChild(section);
-  });
-  if(location.hash==='#older-articles') archive.open=true;
-  sidebar.appendChild(archive);var note=document.createElement('p');note.className='archive-note';note.textContent='Good stories are always worth revisiting. Open a month to explore earlier reads.';sidebar.appendChild(note);layout.appendChild(sidebar);
- }
- source.parentNode.insertBefore(layout,source);source.remove();
+(() => {
+  const source = document.querySelector('.page > ul');
+  if (!source || !source.children.length) return;
+  const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const byMonth = new Map();
+  for (const card of [...source.children]) {
+    const date = card.querySelector('.story-date')?.textContent.trim() || '';
+    const match = date.match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})$/);
+    const month = match ? months.findIndex(month => month.slice(0,3).toLowerCase() === match[2].slice(0,3).toLowerCase()) : -1;
+    const key = month < 0 ? 'undated' : match[3]+'-'+String(month+1).padStart(2,'0');
+    const label = month < 0 ? 'Undated stories' : months[month]+' '+match[3];
+    if (!byMonth.has(key)) byMonth.set(key,{label, entries:[]});
+    byMonth.get(key).entries.push({card, day: month < 0 ? 0 : Number(match[1])});
+  }
+  const index = document.createElement('nav');
+  index.id = 'older-articles';
+  index.className = 'month-directory';
+  index.setAttribute('aria-label','Browse archive by month');
+  const groups = document.createElement('div');
+  groups.id = 'recent';
+  groups.className = 'month-groups';
+  const keys = [...byMonth.keys()].sort((a,b) => a === 'undated' ? 1 : b === 'undated' ? -1 : b.localeCompare(a));
+  for (const [i,key] of keys.entries()) {
+    const {label,entries} = byMonth.get(key);
+    const section = document.createElement('details');
+    section.id = 'month-'+key;
+    section.className = 'month-section';
+    section.open = i === 0 || location.hash === '#'+section.id;
+    const item = document.createElement('a');
+    item.href = '#'+section.id;
+    item.textContent = label;
+    item.addEventListener('click', () => { section.open = true; });
+    index.append(item);
+    const heading = document.createElement('summary');
+    heading.textContent = label + ' · ' + entries.length + (entries.length === 1 ? ' story' : ' stories');
+    section.append(heading);
+    const list = document.createElement('ul');
+    for (const {card} of entries.sort((a,b) => b.day-a.day)) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = card.querySelector('a').href;
+      link.textContent = card.querySelector('h3').textContent;
+      const time = document.createElement('span');
+      time.textContent = card.querySelector('.story-date')?.textContent || '';
+      item.append(link,time);
+      list.append(item);
+    }
+    section.append(list);
+    groups.append(section);
+  }
+  source.replaceWith(index,groups);
+  const hash = location.hash.slice(1);
+  const target = hash && document.getElementById(hash);
+  if (target) requestAnimationFrame(() => target.scrollIntoView());
 })();
 </script>
 </main>
 <footer class="site-footer"><a class="footer-brand" href="/">srini.presents</a><span>Made in Mysuru · Stay curious.</span><a href="/about/">About</a></footer>
-<script>document.getElementById('archive-link').addEventListener('click',function(event){var archive=document.getElementById('older-articles');if(archive){archive.open=true;}else{event.preventDefault();document.getElementById('recent').scrollIntoView();}});</script>
 <script data-goatcounter="https://sriniurs.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
