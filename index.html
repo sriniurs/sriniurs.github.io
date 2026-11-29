@@ -85,6 +85,100 @@ ul{list-style:none;margin:0;padding:0}
   .spotlight .card-copy h2{max-width:none}
   .section-intro>a{font-size:12px}
 }
+/* Curiosity Magazine: proportions, typography and illustrations from the approved reference. */
+:root{--paper:#fcf7ee;--white:#fdf8ee;--teal:#092b34;--ink:#112d34;--rule:#d9c8ad;--mustard:#ffd988;--rust:#74431f}
+.sr-reader-slot.sr-reader-slot,.sr-reader-bar.sr-reader-bar{display:none!important}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.masthead{background:none;color:var(--teal);border:0}
+.mast-inner,.mag-nav-inner,.page,.site-footer{width:min(1460px,calc(100% - 56px))}
+.mast-inner{display:flex;align-items:center;gap:20px;min-height:96px;position:relative;padding-left:clamp(115px,15vw,226px);overflow:visible}
+.palace{position:absolute;bottom:0;left:-28px;width:clamp(145px,17.4vw,266px);height:auto;mix-blend-mode:multiply;mask-image:linear-gradient(90deg,#000 87%,transparent)}
+.mast-wordmark{position:relative;white-space:nowrap;font:bold clamp(28px,3.3vw,52px)/1 var(--serif);letter-spacing:-.04em;text-decoration:none;padding-bottom:9px}
+.mast-wordmark::after{content:"";position:absolute;width:44%;height:12px;border-top:5px solid #d77b13;border-radius:66% 70% 0 0;left:42%;bottom:-12px;transform:rotate(-4deg)}
+.tagline{border-left:1px solid #9a9c8d;padding-left:clamp(11px,1.5vw,25px);font:italic clamp(14px,1.42vw,22px)/1.25 var(--serif);color:var(--ink);white-space:nowrap}
+.mast-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(8px,1.5vw,25px);margin-left:auto;font:bold clamp(15px,1.35vw,21px)/1 var(--serif);white-space:nowrap}
+.mast-nav>a,.mast-nav summary{display:flex;align-items:center;gap:4px;padding:9px 10px;text-decoration:none}
+.mast-nav>a:not([aria-current]):hover,.mast-nav summary:hover{text-decoration:underline;text-underline-offset:3px}
+.mast-nav [aria-current]{background:#fbe5b2;padding-inline:17px;border-radius:40px}
+.explore-menu{position:relative}.explore-menu summary{cursor:pointer;list-style:none}.explore-menu summary::-webkit-details-marker{display:none}
+.explore-links{position:absolute;z-index:6;top:100%;left:0;min-width:max-content;padding:7px;background:var(--white);border:1px solid var(--rule);box-shadow:0 4px 14px #2a2a241e;border-radius:6px}
+.explore-links a{display:block;padding:8px;text-decoration:none}.explore-links a:hover{background:#fbe5b2}
+.mag-nav{background:none;border:0}.mag-nav-inner{display:block;border-bottom:1px solid #51818a}
+.topics{justify-content:center;gap:0;padding:3px 0 9px}
+.topics button{font:bold clamp(14px,1.28vw,20px)/1.2 var(--serif);padding:4px clamp(8px,1.55vw,26px);border-bottom:0;display:flex;align-items:center;gap:8px;position:relative}
+.topics button+button::after{content:"";position:absolute;left:0;width:1px;height:24px;background:#a1adab}
+.topics button[aria-pressed="true"]{background:#f8ead0;border-radius:4px;color:#092b34}
+.topics svg{width:clamp(19px,2.4vw,36px);height:clamp(19px,2.4vw,36px);color:#916316;flex:none}
+.page{padding-top:20px}
+.feature{border:0;background:transparent;border-radius:16px;overflow:hidden}
+.feature-label{left:clamp(14px,2.5vw,38px);top:clamp(9px,1.05vw,16px);border-radius:8px;padding:5px 16px;color:#462d14;font:bold clamp(14px,1.22vw,19px)/1.2 var(--serif);letter-spacing:0}
+.spotlight .story-card{background:transparent}
+.spotlight .story-card>a{grid-template-columns:39% 61%;min-height:clamp(290px,23vw,355px)}
+.spotlight .card-art{grid-column:2;grid-row:1;min-height:100%;border-radius:0 16px 16px 0;background:#faf1dc;position:relative}
+.spotlight .card-art img{object-fit:contain;background:#fbf3df}
+.spotlight .reference-art .card-art img{object-fit:cover;object-position:center center}
+.spotlight .reference-art .card-art{mask-image:linear-gradient(90deg,transparent,#000 15%)}
+.spotlight .card-copy{grid-column:1;grid-row:1;padding:clamp(55px,4.05vw,64px) 8px 14px clamp(18px,2.95vw,46px);justify-content:center;z-index:1}
+.spotlight .story-meta{display:none}
+.spotlight .card-copy h2{position:relative;font:bold clamp(34px,3.35vw,53px)/1.02 var(--serif);margin:0 0 8px;letter-spacing:-.038em}
+.spotlight .card-copy h2::before{content:"";position:absolute;left:calc(-1 * clamp(12px,1.8vw,26px));top:-4px;bottom:-4px;width:5px;background:#dfa120}
+.spotlight .card-copy p{font:italic clamp(17px,1.67vw,25px)/1.12 var(--serif);margin:0 0 12px;color:var(--ink)}
+.spotlight .read-link{background:#073f46;border-radius:10px;padding:8px 20px;font:bold clamp(16px,1.42vw,22px)/1 var(--serif);margin-top:5px}
+.section-intro{margin:16px 0 20px;border:0;padding:0;display:flex;align-items:center;gap:17px}
+.section-intro::after{content:"";flex:1;border-top:1px solid #bda27a}
+.section-intro h2{font:bold clamp(25px,2.45vw,38px)/1.1 var(--serif);letter-spacing:-.035em;margin:0}
+.story-grid{gap:clamp(12px,1.4vw,23px)}
+.story-grid .story-card{border-radius:15px;box-shadow:0 1px 4px #493a2020;overflow:hidden}
+.story-grid .story-card>a:focus-visible{outline-offset:-4px}
+.story-grid .card-art{aspect-ratio:2.75}
+.story-grid .reference-art .card-art img{object-fit:cover}
+.story-grid .card-copy{justify-content:center;position:relative;padding:10px 48px 12px clamp(12px,1.9vw,28px);min-height:77px}
+.story-grid .card-copy h3{font:bold clamp(19px,1.86vw,29px)/1.04 var(--serif);margin:0}
+.story-grid .card-copy p,.story-grid .story-meta,.story-grid .read-link{display:none}
+.story-grid .card-copy::after{content:"›";position:absolute;right:15px;top:50%;transform:translateY(-50%);display:grid;place-items:center;background:#fbe3ab;color:#152b2e;border-radius:50%;width:30px;height:30px;font:bold 27px/1 var(--serif)}
+.sisters{margin-top:clamp(18px,2vw,30px);padding:0;border:0}
+.sister-grid{gap:14px}
+.sister,.sister.health{border:0;overflow:hidden;border-radius:15px;min-height:112px;grid-template-columns:clamp(100px,12.5vw,198px) minmax(0,1fr);gap:0;padding:0;background:#fbe6d2;color:#691526}
+.sister.health{background:#e7edd3;color:#104a36}
+.sister-art{width:100%;height:100%;max-height:122px;object-fit:cover;object-position:left bottom;mask-image:linear-gradient(90deg,#000 80%,transparent 100%)}
+.sister>span{padding:9px 14px 10px 6px}
+.sister strong{font:bold clamp(25px,2.3vw,35px)/1 var(--serif);margin:0 0 5px}
+.sister strong+span{font:italic clamp(14px,1.26vw,19px)/1.25 var(--serif);color:#302825}
+.feed-actions{margin-top:24px}
+@media(max-width:1200px){.topics{justify-content:flex-start}.mast-inner{gap:13px}.mast-nav{gap:4px}.mast-nav>a,.mast-nav summary{padding-inline:8px}}
+@media(max-width:1000px){.mast-inner{flex-wrap:wrap;justify-content:space-between;padding-top:10px;padding-bottom:8px;gap:12px}.mast-nav{margin-left:0}.tagline{order:3;width:100%;border:0;padding:0}.mast-wordmark{padding-bottom:4px}.mast-wordmark::after{display:none}}
+@media(max-width:900px){.story-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.story-grid .card-copy{padding-right:36px}.story-grid .card-copy::after{right:7px;width:24px;height:24px}.spotlight .card-copy h2{font-size:clamp(26px,4vw,40px)}}
+@media(max-width:660px){
+  .mast-inner,.mag-nav-inner,.page,.site-footer{width:calc(100% - 28px)}
+  .mast-inner{display:flex;justify-content:flex-start;align-items:start;min-height:auto;gap:7px;padding:11px 0 3px 76px}
+  .palace{width:117px;top:12px;left:-25px;bottom:auto;right:auto;opacity:1}
+  .mast-wordmark{font-size:clamp(29px,9.2vw,46px);z-index:1;padding-bottom:0}
+  .tagline{order:0;position:relative;font-size:15px}
+  .mast-nav{width:calc(100% + 76px);margin-left:-76px;justify-content:space-between;gap:1px;font-size:15px}
+  .mast-nav>a,.mast-nav summary{min-height:42px;padding:6px 8px}.mast-nav [aria-current]{padding-inline:12px}
+  .mast-nav .search-link svg{width:20px;height:20px}
+  .topics{padding-bottom:6px}.topics button{gap:5px;padding-inline:10px;min-height:36px}
+  .page{padding-top:13px}
+  .feature-label{top:12px;left:11px}
+  .spotlight .story-card>a{min-height:0;display:flex;flex-direction:column}
+  .spotlight .card-art{aspect-ratio:2.22;min-height:0;height:auto;border-radius:12px}
+  .spotlight .reference-art .card-art{mask-image:none}
+  .spotlight .card-copy{padding:15px 4px 5px 15px}
+  .spotlight .card-copy h2{font-size:clamp(32px,8.55vw,45px)}
+  .spotlight .card-copy h2::before{left:-13px;width:4px}
+  .spotlight .card-copy p{font-size:20px}
+  .spotlight .read-link{padding:10px 15px}
+  .story-grid,.sister-grid{grid-template-columns:minmax(0,1fr)}
+  .story-grid .card-copy h3{font-size:25px}
+  .sister,.sister.health{grid-template-columns:106px 1fr;min-height:94px}
+}
+@media(max-width:360px){
+  .mast-inner{padding-left:69px}
+  .mast-wordmark{font-size:clamp(25px,8.8vw,30px)}
+  .mast-nav{width:calc(100% + 69px);margin-left:-69px;font-size:14px}
+  .mast-nav>a,.mast-nav summary{padding-inline:5px}
+  .mast-nav [aria-current]{padding-inline:10px}
+}
 </style><style id="hero-contrast-v2">
 .wordmark{font-size:38px;letter-spacing:-1.2px}.nav-inner{padding-top:22px;padding-bottom:22px}
 .hero{background:#09283f;grid-template-columns:46% 54%}.hero-copy{color:#fffdf4;padding:42px 34px}.hero h1{color:#ffe53a}.hero .eyebrow{color:#9ce8e5}.hero-sub strong{color:#ffe53a}.hero-button{color:#09283f}.meet{border-top-color:#547080}.hero-art{background:#08b6bc;object-fit:contain;min-height:0;align-self:center;display:block}
@@ -104,47 +198,42 @@ ul{list-style:none;margin:0;padding:0}
 <a class="skip-link" href="#featured">Skip to stories</a>
 <header class="masthead">
   <div class="mast-inner">
-    <div class="mast-copy">
-      <p class="kicker mast-kicker"><span aria-hidden="true">✦</span> An illustrated magazine from Mysuru</p>
-      <h1><a href="/">srini<span>.</span>presents</a></h1>
-      <p class="tagline">The Whole Story, Simply Told.</p>
-    </div>
-    <svg class="palace" viewBox="0 0 380 150" aria-hidden="true" focusable="false">
-      <circle cx="287" cy="43" r="27" fill="#e9b64c" opacity=".85"/>
-      <path d="M5 111Q64 46 120 99Q154 66 193 98Q252 59 289 93Q328 69 378 107V143H5Z" fill="#1b5350"/>
-      <g fill="#174340" stroke="#e9b64c" stroke-width="1.5" stroke-linejoin="round">
-        <path d="M24 132h332M45 132v-28h39V85h37v20h33V75h16V52h40v23h16v30h33V85h37v19h39v28Z"/>
-        <path d="M78 85q5-14 12-19q9-7 12-18q3 11 12 18q7 5 12 19Zm176 0q5-14 12-19q9-7 12-18q3 11 12 18q7 5 12 19ZM164 52q5-16 15-24q8-7 11-22q3 15 11 22q10 8 15 24Z"/>
-        <path d="M45 108h109m72 0h109M155 78h71m-63 18h54M57 131v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m78 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m18 0v-12q5-9 10 0v12m-146 0v-18q13-22 26 0v18m-15-56V62q2-5 4 0v13M98 100v-8q4-6 8 0v8m168 0v-8q4-6 8 0v8" fill="none"/>
-      </g>
-      <path d="M10 141h360M28 147h324" fill="none" stroke="#e9b64c" stroke-width="1" opacity=".55"/>
-      <path d="M50 53h12m-6-6v12m274-3h12m-6-6v12m-201-25h8m-4-4v8" stroke="#e9b64c" stroke-width="1.3"/>
-    </svg>
+    <img class="palace" src="/assets/magazine/palace.webp" alt="" width="266" height="99">
+    <a class="mast-wordmark" href="/">srini presents</a>
+    <p class="tagline">The Whole Story, Simply Told.</p>
+    <nav class="mast-nav" aria-label="Main navigation">
+      <a href="/" aria-current="page">Home</a>
+      <details class="explore-menu"><summary>Explore <span aria-hidden="true">⌄</span></summary>
+        <div class="explore-links"><a href="#recent">Stories by topic</a><a href="#sister-sites">Sister sites</a></div>
+      </details>
+      <a href="/archive/">Archive</a><a href="/about/">About</a>
+      <a class="search-link" href="/search/" aria-label="Search"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7.5"/><path d="m17 17 7 7"/></svg></a>
+    </nav>
   </div>
+  <h1 class="visually-hidden">Srini Presents</h1>
 </header>
 <nav class="mag-nav" aria-label="Magazine navigation">
   <div class="mag-nav-inner">
     <div class="topics" id="topics" role="group" aria-label="Filter previous stories" hidden>
-      <button type="button" data-topic="all" aria-pressed="true">All stories</button>
-      <button type="button" data-topic="local" aria-pressed="false">Mysuru &amp; Karnataka</button>
-      <button type="button" data-topic="india" aria-pressed="false">India</button>
-      <button type="button" data-topic="money" aria-pressed="false">Money</button>
-      <button type="button" data-topic="health" aria-pressed="false">Health</button>
-      <button type="button" data-topic="science" aria-pressed="false">Science &amp; AI</button>
-      <button type="button" data-topic="culture" aria-pressed="false">Culture</button>
+      <button type="button" data-topic="local" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20M4 21v-7h4v7m8 0v-7h4v7M8 21V11h8v10M4 14l2-4 2 4m8 0 2-4 2 4M8 11l4-6 4 6m-4-6V2m-2 19v-3a2 2 0 0 1 4 0v3"/></svg>Mysuru &amp; Karnataka</button>
+      <button type="button" data-topic="india" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 3 4 2 4-2 4 3-3 3 2 3 3-2 2 2-4 2-2 3-3-1-2 6-3-4-1-5-3-3 2-3z" fill="currentColor" stroke-width="1"/></svg>India</button>
+      <button type="button" data-topic="money" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="8" cy="12" rx="5" ry="2.5"/><path d="M3 12v7c0 3 10 3 10 0v-7M3 15.5c0 3 10 3 10 0"/><ellipse cx="17" cy="5" rx="5" ry="2.5"/><path d="M12 5v5m10-5v12c0 2-5 3-9 2m0-4c3 1 9 1 9-2m-9-3c3 1 9 1 9-2"/></svg>Money</button>
+      <button type="button" data-topic="health" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C8 18 2 13 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 5-6 10-10 13z" fill="currentColor"/><path d="M4 12h5l1-4 3 8 2-4h5" stroke="#fff5d8"/></svg>Health</button>
+      <button type="button" data-topic="science" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>Science &amp; AI</button>
+      <button type="button" data-topic="culture" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m2 6 11-3 2 8q-1 6-6 6-5 0-7-11Zm9 11 2 3q6 4 9-4l1-6-7-2M5 9l2-1m3 0 2-1m-5 5q2 2 4-1m5 2 3 1m-3 4 3 1"/></svg>Culture</button>
       <button type="button" data-topic="curiosity" aria-pressed="false">Curiosity</button>
+      <button type="button" data-topic="all" aria-pressed="true">All stories</button>
     </div>
-    <div class="utility"><a href="/archive/">Archive</a></div>
+
   </div>
 </nav>
 <main class="page" id="featured" tabindex="-1">
   <section class="feature" aria-label="Latest story" hidden>
-    <p class="kicker feature-label">Latest story</p>
+    <p class="kicker feature-label">Today’s story</p>
     <ul class="spotlight" id="spotlight"></ul>
   </section>
   <div class="section-intro" id="recent">
-    <div><p class="kicker">The reading room</p><h2 id="everyday-curiosity">Recent stories</h2></div>
-    <a href="/archive/">Full archive <span aria-hidden="true">↗</span></a>
+    <h2 id="everyday-curiosity">More stories to explore</h2>
   </div>
   <p class="feed-status" id="feed-status" role="status"></p>
 
@@ -231,14 +320,14 @@ ul{list-style:none;margin:0;padding:0}
 <li class="story-card"><a href="/smaller-houses/"><div class="card-art art-1"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><path d="M14 48L50 18L86 48" fill="#e63946"/><path d="M22 46V86H78V46" fill="#ffd23f"/><rect x="40" y="62" width="20" height="24" fill="#1f7ad1"/></g></svg></div><div class="card-copy"><h3>Why Do Indian Houses Keep Getting Smaller?</h3><p>Carpet area, price per square foot and the sofa test: why your budget buys less space.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">30 Oct 2026</span></li>
 <li class="story-card"><a href="/banana-peel/"><div class="card-art art-0"><svg class="ill" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#151515" stroke-width="3" stroke-linejoin="round"><path d="M20 70Q40 90 74 64Q52 70 34 40Z" fill="#ffd23f"/><path d="M34 40L28 30" stroke-width="5"/><path d="M14 86H86" /></g></svg></div><div class="card-copy"><h3>What Happens to Your Banana Peel After the Garbage Truck Leaves?</h3><p>One Mysuru banana peel, followed from the kitchen caddy to a handful of compost.</p><small class="read-link">Read the story <b aria-hidden="true">↗</b></small></div></a><span class="story-date">29 Oct 2026</span></li>
 </ul>
-<div class="feed-actions" id="older-articles"><button type="button" id="more-stories" hidden>Show more stories</button><a href="/archive/">Browse the archive <span aria-hidden="true">↗</span></a></div>
-<section class="sisters" aria-labelledby="sisters-title">
-<h2 id="sisters-title">More from srini.presents</h2>
+<section class="sisters" id="sister-sites" aria-labelledby="sisters-title">
+<h2 class="visually-hidden" id="sisters-title">More from srini.presents</h2>
 <div class="sister-grid">
-<a class="sister bhakti" href="https://bhakti.srinipresents.com/"><span class="sister-icon" aria-hidden="true">✺</span><span><span class="kicker">Tradition &amp; devotion</span><strong>Bhakti Library</strong><span>Explore temples, festivals and devotional traditions.</span></span><span class="sister-arrow" aria-hidden="true">↗</span></a>
-<a class="sister health" href="https://health.srinipresents.com/"><span class="sister-icon" aria-hidden="true">✚</span><span><span class="kicker">Medicine &amp; wellbeing</span><strong>Health</strong><span>Clear explanations for everyday health questions.</span></span><span class="sister-arrow" aria-hidden="true">↗</span></a>
+<a class="sister bhakti" href="https://bhakti.srinipresents.com/"><img class="sister-art" src="/assets/magazine/bhakti.webp" alt="" width="179" height="112" loading="lazy"><span><strong>Bhakti Library <span aria-hidden="true">›</span></strong><span>Stories, people and timeless wisdom from our spiritual traditions.</span></span></a>
+<a class="sister health" href="https://health.srinipresents.com/"><img class="sister-art" src="/assets/magazine/health.webp" alt="" width="206" height="112" loading="lazy"><span><strong>Health <span aria-hidden="true">›</span></strong><span>Clear, practical guides for a healthier life.</span></span></a>
 </div>
 </section>
+<div class="feed-actions" id="older-articles"><button type="button" id="more-stories" hidden>Show more stories</button><a href="/archive/">Browse the archive <span aria-hidden="true">↗</span></a></div>
 <script id="theme-groups-js">
 (() => {
   // The publisher prepends to this one direct .page > ul; never read pending queue entries.
@@ -248,7 +337,7 @@ ul{list-style:none;margin:0;padding:0}
 
   const topics = document.querySelector('#topics');
   const buttons = [...topics.querySelectorAll('button')];
-  const labels = Object.fromEntries(buttons.map(button => [button.dataset.topic, button.textContent]));
+  const labels = Object.fromEntries(buttons.map(button => [button.dataset.topic, button.textContent.trim()]));
   const themes = {
     local: /mysur|mysore|karnataka|bengaluru|kukkarahalli|chamundi|coorg|bandipur|white-roads|street-flood|trin-trin|palace-to-pixels|milk-rupee|zoo-kitchen/i,
     india: /india|parliament|census|voter|delhi|helmet/i,
@@ -268,11 +357,22 @@ ul{list-style:none;margin:0;padding:0}
     } catch { return null; }
   }
 
+  // The reference supplies artwork for these existing stories only.
+  // Every other story still resolves its own share image without manual work.
+  const referenceArt = new Map([
+    ['/gold-fell/', 'gold'], ['/mysuru-second-ring/', 'ring'],
+    ['/kukkarahalli-lake/', 'lake'], ['/operate-on-a-baby-before-birth/', 'birth']
+  ]);
+
   async function cover(card, eager = false) {
     const art = card.querySelector('.card-art');
     const url = siteURL(card.querySelector('a').href, location.href);
     if (!art || !url || art.querySelector('img')) return;
-    const candidates = new Set();
+    const illustration = referenceArt.get(url.pathname);
+    const artwork = illustration && new URL('/assets/magazine/' + illustration + '.webp', location.origin).href;
+    const candidates = new Set(artwork ? [artwork] : []);
+    if (!artwork) await addMetadata();
+    async function addMetadata() {
     try {
       const response = await fetch(url, {signal: AbortSignal.timeout(4500)});
       if (response.ok) {
@@ -288,6 +388,7 @@ ul{list-style:none;margin:0;padding:0}
         }
       }
     } catch { /* Existing card artwork stays visible. */ }
+    }
     const folder = new URL(url.href);
     folder.pathname = folder.pathname.replace(/\/index\.html$/, '/').replace(/\/?$/, '/');
     folder.search = '';
@@ -304,8 +405,15 @@ ul{list-style:none;margin:0;padding:0}
         img.onerror = () => { clearTimeout(timer); resolve(false); };
         img.src = src;
       })) {
+        if (src === artwork) card.classList.add('reference-art');
         art.append(img);
         return;
+      }
+      if (src === artwork) {
+        const conventional = [...candidates].slice(1);
+        conventional.forEach(item => candidates.delete(item));
+        await addMetadata();
+        conventional.forEach(item => candidates.add(item));
       }
     }
   }
@@ -354,19 +462,20 @@ ul{list-style:none;margin:0;padding:0}
   const heading = document.querySelector('#everyday-curiosity');
   const status = document.querySelector('#feed-status');
   let selected = 'all';
-  let limit = 6;
+  const pageSize = 3;
+  let limit = pageSize;
 
   function render(expanding = false) {
     const matching = previous.filter(card => selected === 'all' || card.dataset.topics.split(' ').includes(selected));
     const visible = new Set(matching.slice(0, limit));
-    const firstNew = expanding ? matching[limit - 6] : null;
+    const firstNew = expanding ? matching[limit - pageSize] : null;
     for (const card of previous) {
       card.hidden = !visible.has(card);
       if (card.hidden) observer?.unobserve(card);
       else if (observer) observer.observe(card);
       else loadCover(card);
     }
-    heading.textContent = selected === 'all' ? 'Recent stories' : labels[selected];
+    heading.textContent = selected === 'all' ? 'More stories to explore' : labels[selected];
     status.textContent = !matching.length ? 'No previous stories in this category yet.' :
       selected === 'all' && !expanding ? '' : `Showing ${visible.size} of ${matching.length} previous stories.`;
     more.hidden = matching.length <= limit;
@@ -374,12 +483,15 @@ ul{list-style:none;margin:0;padding:0}
   }
   for (const button of buttons) button.addEventListener('click', () => {
     selected = button.dataset.topic;
-    limit = 6;
+    limit = pageSize;
     buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     render();
     document.querySelector('#recent').scrollIntoView();
   });
-  more.addEventListener('click', () => { limit += 6; render(true); });
+  more.addEventListener('click', () => { limit += pageSize; render(true); });
+  document.querySelector('.explore-menu').addEventListener('click', event => {
+    if (event.target.closest('a')) event.currentTarget.open = false;
+  });
   topics.hidden = false;
   render();
 })();
