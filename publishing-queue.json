@@ -367,12 +367,13 @@
     },
     {
       "number": 37,
-      "url": "https://srinipresents.com/dasara-exhibition/",
-      "path": "/dasara-exhibition/",
-      "title": "The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?",
+      "url": "https://srinipresents.com/temple-crowds/",
+      "path": "/temple-crowds/",
+      "title": "Why Is There No Place to Stand in Our Temples?",
       "not_before": "2026-12-01T05:00:00+05:30",
       "status": "pending",
-      "card_html": "<li class=\"story-card\" data-queue-number=\"37\"><a href=\"/dasara-exhibition/\"><div class=\"card-art art-3\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g stroke=\"#151515\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 46 50 17l35 29Z\" fill=\"#ffd23f\"/><path d=\"M23 46v36h54V46\" fill=\"#fff\"/><path d=\"M41 82V57h18v25\" fill=\"#0f766e\"/><path d=\"M50 17V9h17l-5 5 5 5H53\"/></g></svg></div><div class=\"card-copy\"><h3>The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?</h3><p>How a fair on a dried-up lake became a 90-day business, and where your ticket money goes.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">1 Dec 2026</span></li>"
+      "published_at": null,
+      "card_html": "<li class=\"story-card\" data-queue-number=\"37\"><a href=\"/temple-crowds/\"><div class=\"card-art art-3\"><svg class=\"ill\" viewBox=\"0 0 240 120\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#edd6a4\" d=\"M0 0h240v120H0z\"/><path fill=\"#ba754f\" d=\"M131 81V45h9V32h9V21h11V12h25v9h11v11h9v13h9v36z\"/><path fill=\"#794e46\" d=\"M145 82V52h56v30h-15V64h-23v18z\"/><path fill=\"#bd9877\" d=\"M0 91 240 76v44H0z\"/><g stroke=\"#523f44\" stroke-width=\"2\"><path fill=\"none\" d=\"M5 110Q50 61 102 91t68-13\"/><circle cx=\"30\" cy=\"86\" r=\"5\" fill=\"#ad6347\"/><circle cx=\"58\" cy=\"76\" r=\"5\" fill=\"#9a6048\"/><circle cx=\"87\" cy=\"81\" r=\"5\" fill=\"#ad6347\"/><circle cx=\"116\" cy=\"89\" r=\"5\" fill=\"#9a6048\"/><path fill=\"#3d7370\" d=\"m24 91 12-1 2 17H22z\"/><path fill=\"#bc5f4c\" d=\"m52 81 12-1 2 17H50z\"/><path fill=\"#6e717c\" d=\"m81 86 12-1 2 17H79z\"/><path fill=\"#cda05b\" d=\"m110 94 12-1 2 17h-16z\"/></g></svg></div><div class=\"card-copy\"><h3>Why Is There No Place to Stand in Our Temples?</h3><p>More pilgrims can travel farther than ever. But the shrine at the end of the queue is still the same size.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">1 Dec 2026</span></li>"
     },
     {
       "number": 38,
@@ -411,6 +412,15 @@
       "not_before": "2026-12-05T05:00:00+05:30",
       "status": "pending",
       "card_html": "<li class=\"story-card\" data-queue-number=\"41\"><a href=\"/zoo-kitchen/\"><div class=\"card-art art-2\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g stroke=\"#151515\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M19 55h62a31 29 0 0 1-62 0Z\" fill=\"#ffd23f\"/><path d=\"M31 49c0-14 10-23 19-23s19 9 19 23\" fill=\"#0f766e\"/><path d=\"M25 55h50\"/></g></svg></div><div class=\"card-copy\"><h3>How Does Mysuru&#39;s Zoo Feed Its Animals?</h3><p>Follow the zoo’s food from the kitchen to the animals, and find out why the lions fast on Tuesdays.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">5 Dec 2026</span></li>"
+    },
+    {
+      "number": 42,
+      "url": "https://srinipresents.com/dasara-exhibition/",
+      "path": "/dasara-exhibition/",
+      "title": "The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?",
+      "not_before": "2026-12-06T05:00:00+05:30",
+      "status": "pending",
+      "card_html": "<li class=\"story-card\" data-queue-number=\"42\"><a href=\"/dasara-exhibition/\"><div class=\"card-art art-3\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g stroke=\"#151515\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 46 50 17l35 29Z\" fill=\"#ffd23f\"/><path d=\"M23 46v36h54V46\" fill=\"#fff\"/><path d=\"M41 82V57h18v25\" fill=\"#0f766e\"/><path d=\"M50 17V9h17l-5 5 5 5H53\"/></g></svg></div><div class=\"card-copy\"><h3>The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?</h3><p>How a fair on a dried-up lake became a 90-day business, and where your ticket money goes.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">6 Dec 2026</span></li>"
     }
   ]
 }
