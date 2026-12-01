@@ -3,7 +3,7 @@
   "time_zone": "Asia/Kolkata",
   "publish_time": "05:00",
   "start_date": "2026-11-08",
-  "last_published_on": "2026-12-01",
+  "last_published_on": "2026-12-02",
   "entries": [
     {
       "number": 1,
@@ -381,8 +381,9 @@
       "path": "/kids-these-days/",
       "title": "Kids These Days: Who’s Actually Right?",
       "not_before": "2026-12-02T05:00:00+05:30",
-      "status": "pending",
-      "card_html": "<li class=\"story-card\" data-queue-number=\"38\"><a href=\"/kids-these-days/\"><div class=\"card-art art-5\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><image href=\"/kids-these-days/cover.jpg\" x=\"0\" y=\"0\" width=\"100\" height=\"100\" preserveAspectRatio=\"xMidYMid slice\"/></svg></div><div class=\"card-copy\"><h3>Kids These Days: Who’s Actually Right?</h3><p>Elders and Gen Z put six complaints on trial, from saving and job-hopping to phone use and fake news.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">2 Dec 2026</span></li>"
+      "status": "published",
+      "card_html": "<li class=\"story-card\" data-queue-number=\"38\"><a href=\"/kids-these-days/\"><div class=\"card-art art-5\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><image href=\"/kids-these-days/cover.jpg\" x=\"0\" y=\"0\" width=\"100\" height=\"100\" preserveAspectRatio=\"xMidYMid slice\"/></svg></div><div class=\"card-copy\"><h3>Kids These Days: Who’s Actually Right?</h3><p>Elders and Gen Z put six complaints on trial, from saving and job-hopping to phone use and fake news.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">2 Dec 2026</span></li>",
+      "published_at": "2026-12-02T05:23:13+05:30"
     },
     {
       "number": 39,
