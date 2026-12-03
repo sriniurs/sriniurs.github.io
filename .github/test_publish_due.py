@@ -95,6 +95,25 @@ class PublisherTests(unittest.TestCase):
             self.run_plan('2026-11-09T06:30:00+05:30')
         self.assertEqual((self.root / 'index.html').read_text(), self.page)
 
+    def test_new_entries_require_a_landscape_jpeg_cover(self):
+        self.queue['landscape_cover_from'] = 3
+        entry = self.queue['entries'][1]
+        when = '2026-11-09T05:00:00+05:30'
+        with self.assertRaisesRegex(ValueError, 'Expected a landscape homepage cover'):
+            self.run_plan(when)
+        entry['card_html'] = entry['card_html'].replace(
+            'class="story-card"', 'class="story-card reference-art"').replace(
+            '>second</a>', '><div class="card-art art-0"><img src="/second/card-cover.jpg" '
+            'alt="" width="884" height="644"></div>second</a>')
+        with self.assertRaisesRegex(ValueError, 'Missing homepage cover'):
+            self.run_plan(when)
+        cover = self.root / 'second/card-cover.jpg'
+        cover.write_bytes(b'not a JPEG')
+        with self.assertRaisesRegex(ValueError, 'Homepage cover is not a JPEG'):
+            self.run_plan(when)
+        cover.write_bytes(b'\xff\xd8\xff')
+        self.assertIn('Published #2', self.run_plan(when)[1])
+
     def test_duplicate_numbers_fail(self):
         self.queue['entries'][1]['number'] = 2
         with self.assertRaises(ValueError):

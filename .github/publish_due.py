@@ -98,12 +98,35 @@ def feature(text, card, href):
     return text[:source['inner_start']] + '\n' + card + '\n' + inner + text[source['inner_end']:]
 
 
+def validate_landscape_cover(root, path, card):
+    cover = re.search(r'<div class="card-art(?: [^"]*)?">\s*<img\b([^>]*)>\s*</div>', card)
+    attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', cover[1])) if cover else {}
+    src = attrs.get('src', '')
+    width, height = (attrs.get(key, '') for key in ('width', 'height'))
+    if (not re.match(r'<li class="story-card reference-art"(?:\s|>)', card)
+            or src not in (path + 'card-cover.jpg', path + 'cover.jpg')
+            or not re.fullmatch(r'[1-9][0-9]*', width)
+            or not re.fullmatch(r'[1-9][0-9]*', height)
+            or int(width) <= int(height)
+            or attrs.get('alt') != ''):
+        raise ValueError('Expected a landscape homepage cover for ' + path)
+    image = root / src.lstrip('/')
+    if not image.is_file():
+        raise ValueError('Missing homepage cover: ' + src)
+    with image.open('rb') as stream:
+        if stream.read(3) != b'\xff\xd8\xff':
+            raise ValueError('Homepage cover is not a JPEG: ' + src)
+
+
 def validate(root, queue):
     if queue.get('time_zone') != 'Asia/Kolkata' or queue.get('publish_time') != '05:00':
         raise ValueError('Unexpected queue timezone or release time')
     numbers = [e['number'] for e in queue['entries']]
     if any(type(n) is not int or n <= 0 for n in numbers) or len(set(numbers)) != len(numbers):
         raise ValueError('Queue numbers must be unique positive integers')
+    cover_from = queue.get('landscape_cover_from')
+    if cover_from is not None and (type(cover_from) is not int or cover_from <= 0):
+        raise ValueError('landscape_cover_from must be a positive queue number')
     paths = []
     for e in queue['entries']:
         path = e['path']
@@ -121,6 +144,8 @@ def validate(root, queue):
         if not page.is_file() or '<html' not in page.read_text(encoding='utf-8').lower():
             raise ValueError('Missing or invalid article: ' + str(page))
         card = e['card_html']
+        if cover_from is not None and e['number'] >= cover_from:
+            validate_landscape_cover(root, path, card)
         if len(re.findall(r'<li\b', card)) != 1 or not card.rstrip().endswith('</li>'):
             raise ValueError('Expected one complete story card')
         links = re.findall(r'<a\b[^>]*href=[\"\x27]([^\"\x27]+)', card)
