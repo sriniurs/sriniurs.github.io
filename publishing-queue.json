@@ -3,7 +3,7 @@
   "time_zone": "Asia/Kolkata",
   "publish_time": "05:00",
   "start_date": "2026-11-08",
-  "last_published_on": "2026-12-02",
+  "last_published_on": "2026-12-03",
   "entries": [
     {
       "number": 1,
@@ -391,8 +391,9 @@
       "path": "/what-did-the-it-boom-cost-bengaluru/",
       "title": "What Did the IT Boom Cost Bengaluru?",
       "not_before": "2026-12-03T05:00:00+05:30",
-      "status": "pending",
-      "card_html": "<li class=\"story-card\" data-queue-number=\"39\"><a href=\"/what-did-the-it-boom-cost-bengaluru/\"><div class=\"card-art art-5\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"29\" width=\"56\" height=\"39\" rx=\"5\" fill=\"#f4e2c4\" stroke=\"#151515\" stroke-width=\"3\"/><path d=\"M17 59h42V36H17z\" fill=\"#fff\" stroke=\"#151515\" stroke-width=\"2\"/><path d=\"M22 52l8-7 7 4 12-9m-5 0h5v5M25 76h26m-13-8v8\" fill=\"none\" stroke=\"#151515\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M76 34c0 8-10 15-10 24a10 10 0 0 0 20 0c0-9-10-16-10-24z\" fill=\"#8bd3e6\" stroke=\"#151515\" stroke-width=\"3\"/><path d=\"M65 74q6-5 12 0t12 0\" fill=\"none\" stroke=\"#151515\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></div><div class=\"card-copy\"><h3>What Did the IT Boom Cost Bengaluru?</h3><p>Jobs and exports transformed Bengaluru. What did the boom cost in water, traffic and rent, and what can Mysuru learn?</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">3 Dec 2026</span></li>"
+      "status": "published",
+      "card_html": "<li class=\"story-card\" data-queue-number=\"39\"><a href=\"/what-did-the-it-boom-cost-bengaluru/\"><div class=\"card-art art-5\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"10\" y=\"29\" width=\"56\" height=\"39\" rx=\"5\" fill=\"#f4e2c4\" stroke=\"#151515\" stroke-width=\"3\"/><path d=\"M17 59h42V36H17z\" fill=\"#fff\" stroke=\"#151515\" stroke-width=\"2\"/><path d=\"M22 52l8-7 7 4 12-9m-5 0h5v5M25 76h26m-13-8v8\" fill=\"none\" stroke=\"#151515\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M76 34c0 8-10 15-10 24a10 10 0 0 0 20 0c0-9-10-16-10-24z\" fill=\"#8bd3e6\" stroke=\"#151515\" stroke-width=\"3\"/><path d=\"M65 74q6-5 12 0t12 0\" fill=\"none\" stroke=\"#151515\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></div><div class=\"card-copy\"><h3>What Did the IT Boom Cost Bengaluru?</h3><p>Jobs and exports transformed Bengaluru. What did the boom cost in water, traffic and rent, and what can Mysuru learn?</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">3 Dec 2026</span></li>",
+      "published_at": "2026-12-03T05:57:23+05:30"
     },
     {
       "number": 40,
