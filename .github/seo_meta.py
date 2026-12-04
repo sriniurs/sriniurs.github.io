@@ -9,6 +9,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
+from social_preview import dedicated_override, rendered_share
+
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://srinipresents.com'
 SKIP = {'about', 'archive', 'assets', 'bhakti', 'devi', 'gods', 'health', 'ortho', 'pagefind', 'preview', 'queue', 's', 'search', 'stats'}
@@ -210,16 +212,23 @@ h1{{margin:0;font-size:{size}px;line-height:1.08;overflow-wrap:anywhere}}
         self.page.screenshot(path=str(path), type='jpeg', quality=88)
 
 
-def article_cover(path, head, url, title, art, renderer):
+def article_cover(path, head, url, title, art, renderer, social_hook=None):
     archived = path.name != 'index.html'
     original = path.with_suffix('.png') if archived else path.with_name('og.png')
     generated = (path.with_name(path.stem + '-og-share.jpg') if archived
                  else path.with_name('og-share.jpg'))
     explicit = file_for_url(head.meta.get('og:image', ''), url)
     # Ignore generic and cross-article preview images, even when they exist.
-    if (explicit and explicit.is_file() and explicit.suffix in {'.png', '.jpg', '.jpeg'}
-            and explicit.parent == path.parent
-            and (not archived or explicit.stem in {path.stem, generated.stem})):
+    valid_explicit = (explicit and explicit.is_file() and explicit.suffix in {'.png', '.jpg', '.jpeg'}
+                      and explicit.parent == path.parent
+                      and (not archived or explicit.stem in {path.stem, generated.stem}))
+    if social_hook is not None and not archived:
+        if valid_explicit and dedicated_override(explicit):
+            return explicit
+        illustrated = rendered_share(path, social_hook)
+        if illustrated is not None:
+            return illustrated
+    if valid_explicit:
         return explicit
     if original.is_file():
         return original
@@ -228,7 +237,7 @@ def article_cover(path, head, url, title, art, renderer):
     return generated
 
 
-def process(path, cards, published, thumbnails, renderer):
+def process(path, cards, published, thumbnails, renderer, social_hooks=None):
     page = read_page(path)
     end = HEAD_END.search(page)
     if not end:
@@ -256,7 +265,8 @@ def process(path, cards, published, thumbnails, renderer):
     if not title:
         raise ValueError(f'No article title in {path.relative_to(ROOT)}')
 
-    image = article_cover(path, h, url, title, thumbnails.get(path) or article_art(body), renderer)
+    image = article_cover(path, h, url, title, thumbnails.get(path) or article_art(body),
+                          renderer, (social_hooks or {}).get(slug))
     alt = h.meta.get('og:image:alt') or f'Srini Presents cover for {title}'
     tags, image_url = share_tags(title, desc, url, image, alt)
     authored = Head()
@@ -309,13 +319,19 @@ def main():
     published = {e['path'].strip('/'): e['published_at']
                  for e in queue['entries']
                  if e.get('status') == 'published' and e.get('published_at')}
+    social_from = queue.get('illustrated_share_from')
+    if social_from is not None and (type(social_from) is not int or social_from <= 0):
+        raise ValueError('illustrated_share_from must be a positive queue number')
+    social_hooks = {e['path'].strip('/'): e.get('share_hook', '')
+                    for e in queue['entries']
+                    if social_from is not None and e['number'] >= social_from}
     thumbnails = card_art()
     metadata = {}
     changed = 0
     with ExitStack() as stack:
         renderer = CoverRenderer(stack)
         for path in sorted(story_pages()):
-            article, updated = process(path, cards, published, thumbnails, renderer)
+            article, updated = process(path, cards, published, thumbnails, renderer, social_hooks)
             if article:
                 metadata[path] = article
             changed += updated

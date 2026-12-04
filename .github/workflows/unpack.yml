@@ -22,7 +22,9 @@ jobs:
       - name: Rebuild sitemap.xml and search tags
         run: |
           python3 .github/build_sitemap.py
-          python3 .github/seo_meta.py
+          python3 -m venv "$RUNNER_TEMP/story-seo"
+          "$RUNNER_TEMP/story-seo/bin/pip" install playwright pillow
+          "$RUNNER_TEMP/story-seo/bin/python" .github/seo_meta.py
           python3 .github/site_nav.py
           python3 .github/bhakti_hubs.py
       - name: Commit unpacked files

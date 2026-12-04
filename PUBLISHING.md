@@ -46,6 +46,22 @@ illustration is used. No queue field or scheduling change is needed.
 This is homepage artwork only: retain the article's existing illustrations and
 layout, and keep its social-preview and vertical-share assets separate.
 
+## Social link previews
+
+Queue entries from `illustrated_share_from` onward get a separate 1200 × 630
+JPEG for Facebook, WhatsApp and other link cards. Add an optional `share_hook`
+to each new queue entry: a short, story-specific question or phrase (up to
+9 words and 55 characters), not a repeat of the full title. The SEO builder crops
+the story's painted `card-cover.jpg` (or `cover.jpg`) and adds the hook. Without
+a hook, it uses the art alone. It writes versioned social filenames so new crops
+do not reuse old image URLs.
+
+For bespoke artwork, provide a separately composed 1200 × 630 JPEG named
+`<slug>-custom-og-share.jpg` in the article folder and point the article's
+`og:image` at it. The SEO builder preserves that explicit choice. This does
+not replace the homepage or WhatsApp Status image, alter article text, or post
+anything to social media. Older queue entries keep their existing previews.
+
 ## Publishing behaviour
 
 The script validates the queue, source lists and article files before editing.

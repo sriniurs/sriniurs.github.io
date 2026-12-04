@@ -14,6 +14,11 @@ on:
       - '.github/bhakti_hubs.py'
       - 'bhakti/catalog.json'
       - '.github/seo_meta.py'
+      - '.github/social_preview.py'
+      - '.github/test_social_preview.py'
+      - 'publishing-queue.json'
+      - '**/card-cover.jpg'
+      - '**/cover.jpg'
       - '**/*.html'
   workflow_dispatch:
     inputs:
@@ -55,7 +60,8 @@ jobs:
           (github.event_name == 'schedule' && hashFiles('pagefind/pagefind.js') == '')
         run: |
           python3 -m venv "$RUNNER_TEMP/story-seo"
-          "$RUNNER_TEMP/story-seo/bin/pip" install playwright
+          "$RUNNER_TEMP/story-seo/bin/pip" install playwright pillow
+          "$RUNNER_TEMP/story-seo/bin/python" -m unittest discover -s .github -p test_social_preview.py
           "$RUNNER_TEMP/story-seo/bin/python" .github/seo_meta.py
           python3 .github/site_nav.py
           python3 .github/bhakti_hubs.py

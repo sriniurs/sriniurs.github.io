@@ -5,6 +5,7 @@
   "start_date": "2026-11-08",
   "last_published_on": "2026-12-04",
   "landscape_cover_from": 44,
+  "illustrated_share_from": 41,
   "entries": [
     {
       "number": 1,
@@ -408,6 +409,7 @@
     },
     {
       "number": 41,
+      "share_hook": "What’s on the zoo menu?",
       "url": "https://srinipresents.com/zoo-kitchen/",
       "path": "/zoo-kitchen/",
       "title": "How Does Mysuru's Zoo Feed Its Animals?",
@@ -417,6 +419,7 @@
     },
     {
       "number": 42,
+      "share_hook": "Where did the pink notes go?",
       "url": "https://srinipresents.com/missing-2000-notes/",
       "path": "/missing-2000-notes/",
       "title": "₹5,451 Crore in ₹2,000 Notes Is Still Missing. Who Has It?",
@@ -426,6 +429,7 @@
     },
     {
       "number": 43,
+      "share_hook": "Inside a Parliament sitting",
       "url": "https://srinipresents.com/parliament-session/",
       "path": "/parliament-session/",
       "title": "What Actually Happens When Parliament Meets?",
@@ -436,6 +440,7 @@
     },
     {
       "number": 44,
+      "share_hook": "What does a half helmet miss?",
       "url": "https://srinipresents.com/half-helmet/",
       "path": "/half-helmet/",
       "title": "Why a Half Helmet Is Almost No Helmet",
@@ -445,6 +450,7 @@
     },
     {
       "number": 45,
+      "share_hook": "What’s in a Bengaluru name?",
       "url": "https://srinipresents.com/bengaluru-place-names/",
       "path": "/bengaluru-place-names/",
       "title": "Why Do So Many Bengaluru Places End in ‑halli, ‑palya, ‑pete or ‑sandra?",
@@ -454,6 +460,7 @@
     },
     {
       "number": 46,
+      "share_hook": "Were the good old days healthier?",
       "url": "https://srinipresents.com/did-our-elders-really-live-better/",
       "path": "/did-our-elders-really-live-better/",
       "title": "Did Our Elders Really Live Better?",
@@ -463,6 +470,7 @@
     },
     {
       "number": 47,
+      "share_hook": "Can you reheat yesterday’s rice?",
       "url": "https://srinipresents.com/is-leftover-rice-dangerous/",
       "path": "/is-leftover-rice-dangerous/",
       "title": "Is Leftover Rice Dangerous?",
@@ -472,6 +480,7 @@
     },
     {
       "number": 48,
+      "share_hook": "Ten days. Three months.",
       "url": "https://srinipresents.com/dasara-exhibition/",
       "path": "/dasara-exhibition/",
       "title": "The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?",
@@ -481,6 +490,7 @@
     },
     {
       "number": 49,
+      "share_hook": "Why rangoli before dawn?",
       "url": "https://srinipresents.com/dhanurmasa-rangoli-before-dawn/",
       "path": "/dhanurmasa-rangoli-before-dawn/",
       "title": "Why Do Karnataka Homes Draw Their Biggest Rangoli Before Dawn in December?",
@@ -490,6 +500,7 @@
     },
     {
       "number": 50,
+      "share_hook": "One door. One day a year.",
       "url": "https://srinipresents.com/vaikunta-door/",
       "path": "/vaikunta-door/",
       "title": "Why Do Lakhs Queue for a Door That Opens Once a Year?",
