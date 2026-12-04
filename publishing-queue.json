@@ -417,12 +417,12 @@
     },
     {
       "number": 42,
-      "url": "https://srinipresents.com/dasara-exhibition/",
-      "path": "/dasara-exhibition/",
-      "title": "The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?",
+      "url": "https://srinipresents.com/missing-2000-notes/",
+      "path": "/missing-2000-notes/",
+      "title": "₹5,451 Crore in ₹2,000 Notes Is Still Missing. Who Has It?",
       "not_before": "2026-12-06T05:00:00+05:30",
       "status": "pending",
-      "card_html": "<li class=\"story-card\" data-queue-number=\"42\"><a href=\"/dasara-exhibition/\"><div class=\"card-art art-3\"><svg class=\"ill\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g stroke=\"#151515\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 46 50 17l35 29Z\" fill=\"#ffd23f\"/><path d=\"M23 46v36h54V46\" fill=\"#fff\"/><path d=\"M41 82V57h18v25\" fill=\"#0f766e\"/><path d=\"M50 17V9h17l-5 5 5 5H53\"/></g></svg></div><div class=\"card-copy\"><h3>The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?</h3><p>How a fair on a dried-up lake became a 90-day business, and where your ticket money goes.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">6 Dec 2026</span></li>"
+      "card_html": "<li class=\"story-card reference-art\" data-queue-number=\"42\"><a href=\"/missing-2000-notes/\"><div class=\"card-art art-0\"><img src=\"/missing-2000-notes/card-cover.jpg\" alt=\"\" width=\"884\" height=\"644\"></div><div class=\"card-copy\"><h3>₹5,451 Crore in ₹2,000 Notes Is Still Missing. Who Has It?</h3><p>Why the RBI withdrew the pink ₹2,000 note and what happened to the notes that never came back.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">6 Dec 2026</span></li>"
     },
     {
       "number": 43,
@@ -472,21 +472,30 @@
     },
     {
       "number": 48,
+      "url": "https://srinipresents.com/dasara-exhibition/",
+      "path": "/dasara-exhibition/",
+      "title": "The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?",
+      "not_before": "2026-12-12T05:00:00+05:30",
+      "status": "pending",
+      "card_html": "<li class=\"story-card reference-art\" data-queue-number=\"48\"><a href=\"/dasara-exhibition/\"><div class=\"card-art art-0\"><img src=\"/dasara-exhibition/card-cover.jpg\" alt=\"\" width=\"884\" height=\"644\"></div><div class=\"card-copy\"><h3>The Dasara Exhibition: How Does a 10-Day Festival Run for Three Months?</h3><p>How a fair on a dried-up lake became a 90-day business, and where your ticket money goes.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">12 Dec 2026</span></li>"
+    },
+    {
+      "number": 49,
       "url": "https://srinipresents.com/dhanurmasa-rangoli-before-dawn/",
       "path": "/dhanurmasa-rangoli-before-dawn/",
       "title": "Why Do Karnataka Homes Draw Their Biggest Rangoli Before Dawn in December?",
       "not_before": "2026-12-16T05:00:00+05:30",
       "status": "pending",
-      "card_html": "<li class=\"story-card reference-art\" data-queue-number=\"48\"><a href=\"/dhanurmasa-rangoli-before-dawn/\"><div class=\"card-art art-0\"><img src=\"/dhanurmasa-rangoli-before-dawn/card-cover.jpg\" alt=\"\" width=\"884\" height=\"644\"></div><div class=\"card-copy\"><h3>Why Do Karnataka Homes Draw Their Biggest Rangoli Before Dawn in December?</h3><p>Why Karnataka homes draw rice-flour rangoli before sunrise during Dhanurmasa, and how huggi and pre-dawn worship mark the month.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">16 Dec 2026</span></li>"
+      "card_html": "<li class=\"story-card reference-art\" data-queue-number=\"49\"><a href=\"/dhanurmasa-rangoli-before-dawn/\"><div class=\"card-art art-0\"><img src=\"/dhanurmasa-rangoli-before-dawn/card-cover.jpg\" alt=\"\" width=\"884\" height=\"644\"></div><div class=\"card-copy\"><h3>Why Do Karnataka Homes Draw Their Biggest Rangoli Before Dawn in December?</h3><p>Why Karnataka homes draw rice-flour rangoli before sunrise during Dhanurmasa, and how huggi and pre-dawn worship mark the month.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">16 Dec 2026</span></li>"
     },
     {
-      "number": 49,
+      "number": 50,
       "url": "https://srinipresents.com/vaikunta-door/",
       "path": "/vaikunta-door/",
       "title": "Why Do Lakhs Queue for a Door That Opens Once a Year?",
       "not_before": "2026-12-20T05:00:00+05:30",
       "status": "pending",
-      "card_html": "<li class=\"story-card reference-art\" data-queue-number=\"49\"><a href=\"/vaikunta-door/\"><div class=\"card-art art-0\"><img src=\"/vaikunta-door/card-cover.jpg\" alt=\"\" width=\"884\" height=\"644\"></div><div class=\"card-copy\"><h3>Why Do Lakhs Queue for a Door That Opens Once a Year?</h3><p>What the Vaikunta Dwara means, why devotees skip rice, and what to know before joining the temple queues.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">20 Dec 2026</span></li>"
+      "card_html": "<li class=\"story-card reference-art\" data-queue-number=\"50\"><a href=\"/vaikunta-door/\"><div class=\"card-art art-0\"><img src=\"/vaikunta-door/card-cover.jpg\" alt=\"\" width=\"884\" height=\"644\"></div><div class=\"card-copy\"><h3>Why Do Lakhs Queue for a Door That Opens Once a Year?</h3><p>What the Vaikunta Dwara means, why devotees skip rice, and what to know before joining the temple queues.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">20 Dec 2026</span></li>"
     }
   ]
 }
