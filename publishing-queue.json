@@ -3,7 +3,7 @@
   "time_zone": "Asia/Kolkata",
   "publish_time": "05:00",
   "start_date": "2026-11-08",
-  "last_published_on": "2026-12-03",
+  "last_published_on": "2026-12-04",
   "landscape_cover_from": 44,
   "entries": [
     {
@@ -402,8 +402,9 @@
       "path": "/belagavi-session/",
       "title": "Why Does Karnataka Move Its Government 500 km Every December?",
       "not_before": "2026-12-04T05:00:00+05:30",
-      "status": "pending",
-      "card_html": "<li class=\"story-card reference-art\" data-queue-number=\"40\"><a href=\"/belagavi-session/\"><div class=\"card-art art-0\"><img src=\"/belagavi-session/card-cover.jpg\" alt=\"\" width=\"884\" height=\"644\"></div><div class=\"card-copy\"><h3>Why Does Karnataka Move Its Government 500 km Every December?</h3><p>Every winter, Karnataka’s legislature moves to Belagavi. How the session began, what it costs, and what it delivers.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">4 Dec 2026</span></li>"
+      "status": "published",
+      "card_html": "<li class=\"story-card reference-art\" data-queue-number=\"40\"><a href=\"/belagavi-session/\"><div class=\"card-art art-0\"><img src=\"/belagavi-session/card-cover.jpg\" alt=\"\" width=\"884\" height=\"644\"></div><div class=\"card-copy\"><h3>Why Does Karnataka Move Its Government 500 km Every December?</h3><p>Every winter, Karnataka’s legislature moves to Belagavi. How the session began, what it costs, and what it delivers.</p><small class=\"read-link\">Read the story <b aria-hidden=\"true\">↗</b></small></div></a><span class=\"story-date\">4 Dec 2026</span></li>",
+      "published_at": "2026-12-04T05:37:55+05:30"
     },
     {
       "number": 41,
