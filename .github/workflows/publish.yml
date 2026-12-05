@@ -2,6 +2,8 @@ name: Publish today's story
 on:
   schedule:
     - cron: '30 23 * * *' # 05:00 IST, previous UTC date
+    - cron: '37,52 23 * * *' # 05:07 and 05:22 IST morning recovery checks
+    - cron: '08 0 * * *' # 05:38 IST morning recovery check
     - cron: '15 * * * *' # Hourly recovery checks; script enforces one release per IST day
   push:
     branches: [main]
